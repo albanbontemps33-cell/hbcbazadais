@@ -1,34 +1,34 @@
 {
  "equipe": "-15 G",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u15-masculin-32826/poule-194103/",
- "source_mise_a_jour": "22 nov. 2026 à 18h51",
+ "source_mise_a_jour": "28 nov. 2026 à 23h27",
  "journees": 10,
  "classement": [
   {
    "rang": 1,
    "club": "UNION SPORTIVE TALENCE HANDBALL",
-   "joues": 7,
-   "gagnes": 7,
+   "joues": 8,
+   "gagnes": 8,
    "nuls": 0,
    "perdus": 0,
-   "bp": 281,
-   "bc": 172,
-   "diff": 109,
-   "points": 21,
+   "bp": 316,
+   "bc": 191,
+   "diff": 125,
+   "points": 24,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 2,
    "club": "SC MONSEGUR HB",
-   "joues": 7,
-   "gagnes": 5,
+   "joues": 8,
+   "gagnes": 6,
    "nuls": 0,
    "perdus": 2,
-   "bp": 205,
-   "bc": 187,
-   "diff": 18,
-   "points": 17,
+   "bp": 251,
+   "bc": 217,
+   "diff": 34,
+   "points": 20,
    "nous": false,
    "stats_partielles": false
   },
@@ -63,28 +63,28 @@
   {
    "rang": 5,
    "club": "PE2M HB",
-   "joues": 7,
+   "joues": 8,
    "gagnes": 1,
    "nuls": 1,
-   "perdus": 5,
-   "bp": 264,
-   "bc": 246,
-   "diff": 18,
-   "points": 10,
+   "perdus": 6,
+   "bp": 283,
+   "bc": 281,
+   "diff": 2,
+   "points": 11,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 6,
    "club": "AVENIR PAILLETON",
-   "joues": 7,
+   "joues": 8,
    "gagnes": 1,
    "nuls": 0,
-   "perdus": 6,
-   "bp": 158,
-   "bc": 311,
-   "diff": -153,
-   "points": 9,
+   "perdus": 7,
+   "bp": 188,
+   "bc": 357,
+   "diff": -169,
+   "points": 10,
    "nous": false,
    "stats_partielles": false
   }
@@ -406,13 +406,12 @@
    "date": "Samedi 28 novembre 2026 à 15h15",
    "domicile": "UNION SPORTIVE TALENCE HANDBALL",
    "exterieur": "PE2M HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 28 NOVEMBRE 2026 À 15H15 UNION SPORTIVE TALENCE HANDBALL - - PE2M HB VOIR DÉTAIL DU MATCH REMATCH DISPONIBLE"
+   "score_dom": 35,
+   "score_ext": 19,
+   "affiche": "35 – 19",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2698122",
@@ -421,11 +420,11 @@
    "date": "Samedi 28 novembre 2026 à 17h00",
    "domicile": "SC MONSEGUR HB",
    "exterieur": "AVENIR PAILLETON",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 46,
+   "score_ext": 30,
+   "affiche": "46 – 30",
+   "vainqueur": "dom",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -513,5 +512,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-11-28 16:34"
+ "genere_le": "2026-11-29 00:43"
 }

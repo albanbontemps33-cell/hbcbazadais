@@ -1,7 +1,7 @@
 {
  "equipe": "-18 G",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u18-masculins-32774/poule-194137/",
- "source_mise_a_jour": "27 nov. 2026 à 23h37",
+ "source_mise_a_jour": "29 nov. 2026 à 00h11",
  "journees": 10,
  "classement": [
   {
@@ -42,9 +42,9 @@
    "bp": 152,
    "bc": 165,
    "diff": -13,
-   "points": 10,
+   "points": 13,
    "nous": false,
-   "stats_partielles": false
+   "stats_partielles": true
   },
   {
    "rang": 4,
@@ -70,9 +70,9 @@
    "bp": 177,
    "bc": 231,
    "diff": -54,
-   "points": 6,
+   "points": 7,
    "nous": false,
-   "stats_partielles": false
+   "stats_partielles": true
   }
  ],
  "calendrier": [
@@ -284,7 +284,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 28 NOVEMBRE 2026 À 17H00 LEOGNAN HANDBALL 2 - - AVENIR PAILLETON VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2700916",
@@ -298,7 +299,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 28 NOVEMBRE 2026 À 17H15 CADILLAC - CERONS U18M - - SC MONSEGUR HB VOIR DÉTAIL DU MATCH REMATCH DISPONIBLE"
   },
   {
    "id": "2700921",
@@ -357,5 +359,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-28 02:32"
+ "genere_le": "2026-11-29 00:43"
 }

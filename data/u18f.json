@@ -1,7 +1,7 @@
 {
  "equipe": "-18 F",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u18-feminine-32775/poule-193706/",
- "source_mise_a_jour": "27 nov. 2026 à 14h42",
+ "source_mise_a_jour": "28 nov. 2026 à 23h31",
  "journees": 10,
  "classement": [
   {
@@ -20,6 +20,20 @@
   },
   {
    "rang": 2,
+   "club": "CADILLAC - CERONS U18F",
+   "joues": 8,
+   "gagnes": 3,
+   "nuls": 2,
+   "perdus": 3,
+   "bp": 183,
+   "bc": 227,
+   "diff": -44,
+   "points": 16,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 3,
    "club": "LEOGNAN - TALENCE",
    "joues": 7,
    "gagnes": 3,
@@ -33,7 +47,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 3,
+   "rang": 4,
    "club": "HBC BAZADAIS",
    "joues": 7,
    "gagnes": 3,
@@ -47,7 +61,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 4,
+   "rang": 5,
    "club": "GRADIGNAN HANDBALL CLUB",
    "joues": 6,
    "gagnes": 3,
@@ -61,30 +75,16 @@
    "stats_partielles": false
   },
   {
-   "rang": 5,
-   "club": "CADILLAC - CERONS U18F",
-   "joues": 7,
-   "gagnes": 2,
-   "nuls": 2,
-   "perdus": 3,
-   "bp": 155,
-   "bc": 202,
-   "diff": -47,
-   "points": 13,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
    "rang": 6,
    "club": "SC MONSEGUR HB",
-   "joues": 6,
+   "joues": 7,
    "gagnes": 0,
    "nuls": 1,
-   "perdus": 5,
-   "bp": 136,
-   "bc": 221,
-   "diff": -85,
-   "points": 7,
+   "perdus": 6,
+   "bp": 161,
+   "bc": 249,
+   "diff": -88,
+   "points": 8,
    "nous": false,
    "stats_partielles": false
   }
@@ -392,11 +392,11 @@
    "date": "Samedi 28 novembre 2026 à 19h15",
    "domicile": "CADILLAC - CERONS U18F",
    "exterieur": "SC MONSEGUR HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 28,
+   "score_ext": 25,
+   "affiche": "28 – 25",
+   "vainqueur": "dom",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -512,5 +512,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-28 16:33"
+ "genere_le": "2026-11-29 00:43"
 }
