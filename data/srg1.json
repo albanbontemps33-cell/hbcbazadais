@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "28 nov. 2026 à 23h49",
+ "source_mise_a_jour": "29 nov. 2026 à 06h48",
  "journees": 22,
  "classement": [
   {
@@ -788,7 +788,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 29 NOVEMBRE 2026 À 14H00 ES BLANQUEFORTAISE HBC 2 - - CM FLOIRAC CENON HANDBALL 2 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2635506",
@@ -802,7 +803,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 29 NOVEMBRE 2026 À 16H00 HAILLAN HANDBALL 1 - - HBC LIBOURNE 3 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2635507",
@@ -2023,5 +2025,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-29 00:41"
+ "genere_le": "2026-11-29 16:33"
 }

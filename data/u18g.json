@@ -1,7 +1,7 @@
 {
  "equipe": "-18 G",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u18-masculins-32774/poule-194137/",
- "source_mise_a_jour": "29 nov. 2026 à 00h11",
+ "source_mise_a_jour": "29 nov. 2026 à 06h52",
  "journees": 10,
  "classement": [
   {
@@ -21,58 +21,58 @@
   {
    "rang": 2,
    "club": "CADILLAC - CERONS U18M",
-   "joues": 5,
-   "gagnes": 4,
+   "joues": 6,
+   "gagnes": 5,
    "nuls": 0,
    "perdus": 1,
-   "bp": 147,
-   "bc": 118,
-   "diff": 29,
-   "points": 13,
+   "bp": 202,
+   "bc": 153,
+   "diff": 49,
+   "points": 16,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 3,
    "club": "LEOGNAN HANDBALL 2",
-   "joues": 5,
-   "gagnes": 2,
+   "joues": 6,
+   "gagnes": 3,
    "nuls": 1,
    "perdus": 2,
-   "bp": 152,
-   "bc": 165,
-   "diff": -13,
+   "bp": 199,
+   "bc": 201,
+   "diff": -2,
    "points": 13,
    "nous": false,
-   "stats_partielles": true
+   "stats_partielles": false
   },
   {
    "rang": 4,
    "club": "SC MONSEGUR HB",
-   "joues": 6,
+   "joues": 7,
    "gagnes": 2,
    "nuls": 0,
-   "perdus": 4,
-   "bp": 152,
-   "bc": 139,
-   "diff": 13,
-   "points": 9,
+   "perdus": 5,
+   "bp": 187,
+   "bc": 194,
+   "diff": -7,
+   "points": 10,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 5,
    "club": "AVENIR PAILLETON",
-   "joues": 6,
+   "joues": 7,
    "gagnes": 0,
    "nuls": 0,
-   "perdus": 6,
-   "bp": 177,
-   "bc": 231,
-   "diff": -54,
+   "perdus": 7,
+   "bp": 213,
+   "bc": 278,
+   "diff": -65,
    "points": 7,
    "nous": false,
-   "stats_partielles": true
+   "stats_partielles": false
   }
  ],
  "calendrier": [
@@ -279,13 +279,12 @@
    "date": "Samedi 28 novembre 2026 à 17h00",
    "domicile": "LEOGNAN HANDBALL 2",
    "exterieur": "AVENIR PAILLETON",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 28 NOVEMBRE 2026 À 17H00 LEOGNAN HANDBALL 2 - - AVENIR PAILLETON VOIR DÉTAIL DU MATCH"
+   "score_dom": 47,
+   "score_ext": 36,
+   "affiche": "47 – 36",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2700916",
@@ -294,13 +293,12 @@
    "date": "Samedi 28 novembre 2026 à 17h15",
    "domicile": "CADILLAC - CERONS U18M",
    "exterieur": "SC MONSEGUR HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 28 NOVEMBRE 2026 À 17H15 CADILLAC - CERONS U18M - - SC MONSEGUR HB VOIR DÉTAIL DU MATCH REMATCH DISPONIBLE"
+   "score_dom": 55,
+   "score_ext": 35,
+   "affiche": "55 – 35",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2700921",
@@ -359,5 +357,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-29 00:43"
+ "genere_le": "2026-11-29 16:36"
 }

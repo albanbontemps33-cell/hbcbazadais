@@ -424,7 +424,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 29 NOVEMBRE 2026 À 10H00 HANDBALL SAINT MEDARD D'EYRANS 2 - - HANDBALL CLUB SAINT SYMPHORIEN VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2699081",
@@ -511,5 +512,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-29 00:44"
+ "genere_le": "2026-11-29 16:38"
 }
