@@ -1,7 +1,7 @@
 {
  "equipe": "-13 F 1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u13-feminine-32777/poule-193722/",
- "source_mise_a_jour": "29 nov. 2026 à 10h41",
+ "source_mise_a_jour": "29 nov. 2026 à 19h46",
  "journees": 10,
  "classement": [
   {
@@ -21,43 +21,43 @@
   {
    "rang": 2,
    "club": "STADE LANGONNAIS HB",
-   "joues": 7,
-   "gagnes": 5,
+   "joues": 8,
+   "gagnes": 6,
    "nuls": 0,
    "perdus": 2,
-   "bp": 251,
-   "bc": 178,
-   "diff": 73,
-   "points": 17,
+   "bp": 279,
+   "bc": 202,
+   "diff": 77,
+   "points": 20,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 3,
-   "club": "HBC CREONNAIS",
-   "joues": 7,
+   "club": "HBC BAZADAIS 1",
+   "joues": 8,
    "gagnes": 4,
    "nuls": 0,
-   "perdus": 3,
-   "bp": 206,
-   "bc": 196,
-   "diff": 10,
-   "points": 15,
-   "nous": false,
+   "perdus": 4,
+   "bp": 207,
+   "bc": 228,
+   "diff": -21,
+   "points": 16,
+   "nous": true,
    "stats_partielles": false
   },
   {
    "rang": 4,
-   "club": "HBC BAZADAIS 1",
-   "joues": 7,
-   "gagnes": 3,
+   "club": "HBC CREONNAIS",
+   "joues": 8,
+   "gagnes": 4,
    "nuls": 0,
    "perdus": 4,
-   "bp": 177,
-   "bc": 202,
-   "diff": -25,
-   "points": 13,
-   "nous": true,
+   "bp": 230,
+   "bc": 224,
+   "diff": 6,
+   "points": 16,
+   "nous": false,
    "stats_partielles": false
   },
   {
@@ -77,14 +77,14 @@
   {
    "rang": 6,
    "club": "SA GAZINET CESTAS",
-   "joues": 7,
+   "joues": 8,
    "gagnes": 1,
    "nuls": 0,
-   "perdus": 6,
-   "bp": 145,
-   "bc": 239,
-   "diff": -94,
-   "points": 9,
+   "perdus": 7,
+   "bp": 171,
+   "bc": 269,
+   "diff": -98,
+   "points": 10,
    "nous": false,
    "stats_partielles": false
   }
@@ -391,13 +391,12 @@
    "date": "Samedi 28 novembre 2026 à 11h00",
    "domicile": "HBC BAZADAIS 1",
    "exterieur": "SA GAZINET CESTAS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true,
-   "brut": "SAMEDI 28 NOVEMBRE 2026 À 11H00 HBC BAZADAIS 1 - - SA GAZINET CESTAS VOIR DÉTAIL DU MATCH"
+   "score_dom": 30,
+   "score_ext": 26,
+   "affiche": "30 – 26",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": true
   },
   {
    "id": "2699522",
@@ -406,13 +405,12 @@
    "date": "Samedi 28 novembre 2026 à 14h45",
    "domicile": "HBC CREONNAIS",
    "exterieur": "STADE LANGONNAIS HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 28 NOVEMBRE 2026 À 14H45 HBC CREONNAIS - - STADE LANGONNAIS HB VOIR DÉTAIL DU MATCH"
+   "score_dom": 24,
+   "score_ext": 28,
+   "affiche": "24 – 28",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2699520",
@@ -513,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-29 16:39"
+ "genere_le": "2026-11-30 01:18"
 }

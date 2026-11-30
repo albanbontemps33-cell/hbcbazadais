@@ -1,25 +1,11 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "29 nov. 2026 à 06h47",
+ "source_mise_a_jour": "29 nov. 2026 à 18h03",
  "journees": 22,
  "classement": [
   {
    "rang": 1,
-   "club": "HANDBALL CUBZAGUAIS",
-   "joues": 8,
-   "gagnes": 5,
-   "nuls": 1,
-   "perdus": 2,
-   "bp": 232,
-   "bc": 219,
-   "diff": 13,
-   "points": 19,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 2,
    "club": "HBC BAZADAIS",
    "joues": 8,
    "gagnes": 5,
@@ -33,7 +19,35 @@
    "stats_partielles": false
   },
   {
+   "rang": 2,
+   "club": "LORMONT HANDBALL HAUTS DE GARONNE",
+   "joues": 7,
+   "gagnes": 6,
+   "nuls": 0,
+   "perdus": 1,
+   "bp": 231,
+   "bc": 139,
+   "diff": 92,
+   "points": 19,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
    "rang": 3,
+   "club": "HANDBALL CUBZAGUAIS",
+   "joues": 8,
+   "gagnes": 5,
+   "nuls": 1,
+   "perdus": 2,
+   "bp": 232,
+   "bc": 219,
+   "diff": 13,
+   "points": 19,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 4,
    "club": "SA GAZINET CESTAS 2",
    "joues": 8,
    "gagnes": 5,
@@ -47,7 +61,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 4,
+   "rang": 5,
    "club": "HBC PAYS CASTILLONNAIS",
    "joues": 7,
    "gagnes": 5,
@@ -57,20 +71,6 @@
    "bc": 143,
    "diff": 25,
    "points": 17,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 5,
-   "club": "LORMONT HANDBALL HAUTS DE GARONNE",
-   "joues": 6,
-   "gagnes": 5,
-   "nuls": 0,
-   "perdus": 1,
-   "bp": 192,
-   "bc": 117,
-   "diff": 75,
-   "points": 16,
    "nous": false,
    "stats_partielles": false
   },
@@ -91,14 +91,14 @@
   {
    "rang": 7,
    "club": "HAILLAN HANDBALL",
-   "joues": 7,
+   "joues": 8,
    "gagnes": 4,
    "nuls": 0,
-   "perdus": 3,
-   "bp": 168,
-   "bc": 148,
-   "diff": 20,
-   "points": 15,
+   "perdus": 4,
+   "bp": 190,
+   "bc": 187,
+   "diff": 3,
+   "points": 16,
    "nous": false,
    "stats_partielles": false
   },
@@ -783,13 +783,12 @@
    "date": "Samedi 28 novembre 2026 à 20h00",
    "domicile": "HAILLAN HANDBALL",
    "exterieur": "LORMONT HANDBALL HAUTS DE GARONNE",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 28 NOVEMBRE 2026 À 20H00 HAILLAN HANDBALL - - LORMONT HANDBALL HAUTS DE GARONNE VOIR DÉTAIL DU MATCH"
+   "score_dom": 22,
+   "score_ext": 39,
+   "affiche": "22 – 39",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2636305",
@@ -2024,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-29 16:35"
+ "genere_le": "2026-11-30 01:15"
 }

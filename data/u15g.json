@@ -1,7 +1,7 @@
 {
  "equipe": "-15 G",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u15-masculin-32826/poule-194103/",
- "source_mise_a_jour": "29 nov. 2026 à 00h08",
+ "source_mise_a_jour": "29 nov. 2026 à 19h46",
  "journees": 10,
  "classement": [
   {
@@ -34,30 +34,30 @@
   },
   {
    "rang": 3,
-   "club": "CADILLAC/CERONS U15M",
-   "joues": 7,
-   "gagnes": 3,
-   "nuls": 1,
-   "perdus": 3,
-   "bp": 219,
-   "bc": 222,
-   "diff": -3,
-   "points": 13,
-   "nous": false,
+   "club": "HBC BAZADAIS",
+   "joues": 8,
+   "gagnes": 4,
+   "nuls": 0,
+   "perdus": 4,
+   "bp": 283,
+   "bc": 260,
+   "diff": 23,
+   "points": 16,
+   "nous": true,
    "stats_partielles": false
   },
   {
    "rang": 4,
-   "club": "HBC BAZADAIS",
-   "joues": 7,
+   "club": "CADILLAC/CERONS U15M",
+   "joues": 8,
    "gagnes": 3,
-   "nuls": 0,
+   "nuls": 1,
    "perdus": 4,
-   "bp": 244,
-   "bc": 233,
-   "diff": 11,
-   "points": 13,
-   "nous": true,
+   "bp": 246,
+   "bc": 261,
+   "diff": -15,
+   "points": 14,
+   "nous": false,
    "stats_partielles": false
   },
   {
@@ -391,13 +391,12 @@
    "date": "Samedi 28 novembre 2026 à 12h30",
    "domicile": "HBC BAZADAIS",
    "exterieur": "CADILLAC/CERONS U15M",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true,
-   "brut": "SAMEDI 28 NOVEMBRE 2026 À 12H30 HBC BAZADAIS - - CADILLAC/CERONS U15M VOIR DÉTAIL DU MATCH"
+   "score_dom": 39,
+   "score_ext": 27,
+   "affiche": "39 – 27",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": true
   },
   {
    "id": "2698121",
@@ -512,5 +511,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-11-29 16:37"
+ "genere_le": "2026-11-30 01:16"
 }
