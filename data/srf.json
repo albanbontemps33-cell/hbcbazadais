@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "30 nov. 2026 à 21h32",
+ "source_mise_a_jour": "3 déc. 2026 à 12h28",
  "journees": 22,
  "classement": [
   {
@@ -833,20 +833,6 @@
    "nous": false
   },
   {
-   "id": "2636307",
-   "journee": 9,
-   "iso": "2026-12-05T19:00",
-   "date": "Samedi 5 décembre 2026 à 19h00",
-   "domicile": "AVENIR PAILLETON 2",
-   "exterieur": "ARCACHON LA TESTE HBC",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
    "id": "2636309",
    "journee": 9,
    "iso": "2026-12-05T19:30",
@@ -859,6 +845,20 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": true
+  },
+  {
+   "id": "2636307",
+   "journee": 9,
+   "iso": "2026-12-05T20:00",
+   "date": "Samedi 5 décembre 2026 à 20h00",
+   "domicile": "AVENIR PAILLETON 2",
+   "exterieur": "ARCACHON LA TESTE HBC",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
   },
   {
    "id": "2636306",
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-02 11:52"
+ "genere_le": "2026-12-03 16:07"
 }
