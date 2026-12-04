@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "4 déc. 2026 à 06h32",
+ "source_mise_a_jour": "4 déc. 2026 à 10h52",
  "journees": 22,
  "classement": [
   {
@@ -975,8 +975,8 @@
   {
    "id": "2636313",
    "journee": 10,
-   "iso": "2026-12-13T15:00",
-   "date": "Dimanche 13 décembre 2026 à 15h00",
+   "iso": "2026-12-13T16:00",
+   "date": "Dimanche 13 décembre 2026 à 16h00",
    "domicile": "HAILLAN HANDBALL",
    "exterieur": "HANDBALL CUBZAGUAIS",
    "score_dom": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-04 10:43"
+ "genere_le": "2026-12-04 21:51"
 }

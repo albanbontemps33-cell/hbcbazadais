@@ -1,7 +1,7 @@
 {
  "equipe": "-13 F 2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u13-feminine-32777/poule-194061/",
- "source_mise_a_jour": "3 déc. 2026 à 22h05",
+ "source_mise_a_jour": "4 déc. 2026 à 10h49",
  "journees": 10,
  "classement": [
   {
@@ -28,9 +28,9 @@
    "bp": 168,
    "bc": 109,
    "diff": 59,
-   "points": 19,
+   "points": 22,
    "nous": false,
-   "stats_partielles": true
+   "stats_partielles": false
   },
   {
    "rang": 3,
@@ -511,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-04 10:45"
+ "genere_le": "2026-12-04 21:55"
 }
