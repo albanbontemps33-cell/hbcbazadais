@@ -1,34 +1,34 @@
 {
  "equipe": "-13 F 1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u13-feminine-32777/poule-193722/",
- "source_mise_a_jour": "29 nov. 2026 à 19h46",
+ "source_mise_a_jour": "5 déc. 2026 à 13h21",
  "journees": 10,
  "classement": [
   {
    "rang": 1,
    "club": "HBC TEICHOIS 1",
-   "joues": 8,
-   "gagnes": 7,
+   "joues": 9,
+   "gagnes": 8,
    "nuls": 0,
    "perdus": 1,
-   "bp": 261,
-   "bc": 136,
-   "diff": 125,
-   "points": 22,
+   "bp": 305,
+   "bc": 162,
+   "diff": 143,
+   "points": 25,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 2,
    "club": "STADE LANGONNAIS HB",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 6,
    "nuls": 0,
-   "perdus": 2,
-   "bp": 279,
-   "bc": 202,
-   "diff": 77,
-   "points": 20,
+   "perdus": 3,
+   "bp": 305,
+   "bc": 246,
+   "diff": 59,
+   "points": 21,
    "nous": false,
    "stats_partielles": false
   },
@@ -433,11 +433,11 @@
    "date": "Samedi 5 décembre 2026 à 12h15",
    "domicile": "HBC TEICHOIS 1",
    "exterieur": "STADE LANGONNAIS HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 44,
+   "score_ext": 26,
+   "affiche": "44 – 26",
+   "vainqueur": "dom",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -452,7 +452,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": true
+   "nous": true,
+   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 15H00 PE2M HB 1 - - HBC BAZADAIS 1 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2699523",
@@ -511,5 +512,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-30 01:18"
+ "genere_le": "2026-12-05 16:40"
 }

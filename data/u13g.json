@@ -438,7 +438,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 16H30 CADILLAC - CERONS U13M - - HANDBALL SAINT MEDARD D'EYRANS 2 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2699080",
@@ -511,5 +512,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-11-30 20:14"
+ "genere_le": "2026-12-05 16:40"
 }

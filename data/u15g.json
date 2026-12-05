@@ -438,7 +438,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 14H30 CADILLAC/CERONS U15M - - AVENIR PAILLETON VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2698125",
@@ -511,5 +512,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-11-30 01:16"
+ "genere_le": "2026-12-05 16:39"
 }

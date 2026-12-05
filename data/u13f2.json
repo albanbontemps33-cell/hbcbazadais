@@ -438,7 +438,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 16H00 HANDBALL SAINT MEDARD D'EYRANS - - CADILLAC CERONS U13F VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2699733",
@@ -452,7 +453,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": true
+   "nous": true,
+   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 16H15 HBC BAZADAIS 2 - - AVENIR PAILLETON VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2699735",
@@ -511,5 +513,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-04 21:55"
+ "genere_le": "2026-12-05 16:40"
 }
