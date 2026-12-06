@@ -1,7 +1,7 @@
 {
  "equipe": "-13 F 1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u13-feminine-32777/poule-193722/",
- "source_mise_a_jour": "5 déc. 2026 à 13h21",
+ "source_mise_a_jour": "5 déc. 2026 à 23h55",
  "journees": 10,
  "classement": [
   {
@@ -35,14 +35,14 @@
   {
    "rang": 3,
    "club": "HBC BAZADAIS 1",
-   "joues": 8,
-   "gagnes": 4,
+   "joues": 9,
+   "gagnes": 5,
    "nuls": 0,
    "perdus": 4,
-   "bp": 207,
-   "bc": 228,
-   "diff": -21,
-   "points": 16,
+   "bp": 233,
+   "bc": 248,
+   "diff": -15,
+   "points": 19,
    "nous": true,
    "stats_partielles": false
   },
@@ -63,14 +63,14 @@
   {
    "rang": 5,
    "club": "PE2M HB 1",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 2,
    "nuls": 0,
-   "perdus": 6,
-   "bp": 146,
-   "bc": 235,
-   "diff": -89,
-   "points": 12,
+   "perdus": 7,
+   "bp": 166,
+   "bc": 261,
+   "diff": -95,
+   "points": 13,
    "nous": false,
    "stats_partielles": false
   },
@@ -447,13 +447,12 @@
    "date": "Samedi 5 décembre 2026 à 15h00",
    "domicile": "PE2M HB 1",
    "exterieur": "HBC BAZADAIS 1",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true,
-   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 15H00 PE2M HB 1 - - HBC BAZADAIS 1 VOIR DÉTAIL DU MATCH"
+   "score_dom": 20,
+   "score_ext": 26,
+   "affiche": "20 – 26",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": true
   },
   {
    "id": "2699523",
@@ -512,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-05 16:40"
+ "genere_le": "2026-12-06 01:07"
 }

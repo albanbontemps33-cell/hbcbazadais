@@ -1,48 +1,48 @@
 {
  "equipe": "-15 F",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u15-feminine-32776/poule-194055/",
- "source_mise_a_jour": "1 déc. 2026 à 16h32",
+ "source_mise_a_jour": "6 déc. 2026 à 00h00",
  "journees": 10,
  "classement": [
   {
    "rang": 1,
    "club": "HBC BAZADAIS",
-   "joues": 7,
-   "gagnes": 7,
+   "joues": 8,
+   "gagnes": 8,
    "nuls": 0,
    "perdus": 0,
-   "bp": 284,
-   "bc": 95,
-   "diff": 189,
-   "points": 21,
+   "bp": 319,
+   "bc": 119,
+   "diff": 200,
+   "points": 24,
    "nous": true,
    "stats_partielles": false
   },
   {
    "rang": 2,
    "club": "BORDEAUX ETUDIANTS CLUB",
-   "joues": 6,
+   "joues": 7,
    "gagnes": 5,
    "nuls": 0,
-   "perdus": 1,
-   "bp": 103,
-   "bc": 100,
-   "diff": 3,
-   "points": 16,
+   "perdus": 2,
+   "bp": 127,
+   "bc": 135,
+   "diff": -8,
+   "points": 17,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 3,
    "club": "SC MONSEGUR HB",
-   "joues": 6,
-   "gagnes": 2,
+   "joues": 7,
+   "gagnes": 3,
    "nuls": 0,
    "perdus": 4,
-   "bp": 121,
-   "bc": 172,
-   "diff": -51,
-   "points": 10,
+   "bp": 159,
+   "bc": 198,
+   "diff": -39,
+   "points": 13,
    "nous": false,
    "stats_partielles": false
   },
@@ -63,14 +63,14 @@
   {
    "rang": 5,
    "club": "CADILLAC CERONS U15F",
-   "joues": 6,
+   "joues": 7,
    "gagnes": 1,
    "nuls": 0,
-   "perdus": 5,
-   "bp": 71,
-   "bc": 148,
-   "diff": -77,
-   "points": 7,
+   "perdus": 6,
+   "bp": 97,
+   "bc": 186,
+   "diff": -89,
+   "points": 8,
    "nous": false,
    "stats_partielles": false
   }
@@ -307,13 +307,12 @@
    "date": "Samedi 5 décembre 2026 à 14h15",
    "domicile": "BORDEAUX ETUDIANTS CLUB",
    "exterieur": "HBC BAZADAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true,
-   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 14H15 BORDEAUX ETUDIANTS CLUB - - HBC BAZADAIS VOIR DÉTAIL DU MATCH"
+   "score_dom": 24,
+   "score_ext": 35,
+   "affiche": "24 – 35",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": true
   },
   {
    "id": "2699855",
@@ -322,13 +321,12 @@
    "date": "Samedi 5 décembre 2026 à 15h30",
    "domicile": "SC MONSEGUR HB",
    "exterieur": "CADILLAC CERONS U15F",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 15H30 SC MONSEGUR HB - - CADILLAC CERONS U15F VOIR DÉTAIL DU MATCH"
+   "score_dom": 38,
+   "score_ext": 26,
+   "affiche": "38 – 26",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2699858",
@@ -359,5 +357,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-05 16:39"
+ "genere_le": "2026-12-06 01:07"
 }

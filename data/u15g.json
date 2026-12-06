@@ -1,20 +1,20 @@
 {
  "equipe": "-15 G",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u15-masculin-32826/poule-194103/",
- "source_mise_a_jour": "29 nov. 2026 à 19h46",
+ "source_mise_a_jour": "5 déc. 2026 à 23h55",
  "journees": 10,
  "classement": [
   {
    "rang": 1,
    "club": "UNION SPORTIVE TALENCE HANDBALL",
-   "joues": 8,
-   "gagnes": 8,
+   "joues": 9,
+   "gagnes": 9,
    "nuls": 0,
    "perdus": 0,
-   "bp": 316,
-   "bc": 191,
-   "diff": 125,
-   "points": 24,
+   "bp": 362,
+   "bc": 213,
+   "diff": 149,
+   "points": 27,
    "nous": false,
    "stats_partielles": false
   },
@@ -35,28 +35,28 @@
   {
    "rang": 3,
    "club": "HBC BAZADAIS",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 4,
    "nuls": 0,
-   "perdus": 4,
-   "bp": 283,
-   "bc": 260,
-   "diff": 23,
-   "points": 16,
+   "perdus": 5,
+   "bp": 305,
+   "bc": 306,
+   "diff": -1,
+   "points": 17,
    "nous": true,
    "stats_partielles": false
   },
   {
    "rang": 4,
    "club": "CADILLAC/CERONS U15M",
-   "joues": 8,
-   "gagnes": 3,
+   "joues": 9,
+   "gagnes": 4,
    "nuls": 1,
    "perdus": 4,
-   "bp": 246,
-   "bc": 261,
-   "diff": -15,
-   "points": 14,
+   "bp": 299,
+   "bc": 292,
+   "diff": 7,
+   "points": 17,
    "nous": false,
    "stats_partielles": false
   },
@@ -77,14 +77,14 @@
   {
    "rang": 6,
    "club": "AVENIR PAILLETON",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 1,
    "nuls": 0,
-   "perdus": 7,
-   "bp": 188,
-   "bc": 357,
-   "diff": -169,
-   "points": 10,
+   "perdus": 8,
+   "bp": 219,
+   "bc": 410,
+   "diff": -191,
+   "points": 11,
    "nous": false,
    "stats_partielles": false
   }
@@ -433,13 +433,12 @@
    "date": "Samedi 5 décembre 2026 à 14h30",
    "domicile": "CADILLAC/CERONS U15M",
    "exterieur": "AVENIR PAILLETON",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 5 DÉCEMBRE 2026 À 14H30 CADILLAC/CERONS U15M - - AVENIR PAILLETON VOIR DÉTAIL DU MATCH"
+   "score_dom": 53,
+   "score_ext": 31,
+   "affiche": "53 – 31",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2698125",
@@ -448,11 +447,11 @@
    "date": "Samedi 5 décembre 2026 à 17h45",
    "domicile": "HBC BAZADAIS",
    "exterieur": "UNION SPORTIVE TALENCE HANDBALL",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 22,
+   "score_ext": 46,
+   "affiche": "22 – 46",
+   "vainqueur": "ext",
+   "statut": "joué",
    "nous": true
   },
   {
@@ -512,5 +511,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-12-05 16:39"
+ "genere_le": "2026-12-06 01:06"
 }
