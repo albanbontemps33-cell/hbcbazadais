@@ -466,7 +466,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 6 DÉCEMBRE 2026 À 11H30 PE2M HB - - SC MONSEGUR HB VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2698127",
@@ -511,5 +512,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-12-06 01:06"
+ "genere_le": "2026-12-06 16:43"
 }

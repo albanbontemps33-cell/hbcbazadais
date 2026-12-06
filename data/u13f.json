@@ -466,7 +466,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 6 DÉCEMBRE 2026 À 10H30 SA GAZINET CESTAS - - HBC CREONNAIS VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2699528",
@@ -511,5 +512,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-06 01:07"
+ "genere_le": "2026-12-06 16:44"
 }

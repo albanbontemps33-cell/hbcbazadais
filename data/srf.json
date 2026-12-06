@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "5 déc. 2026 à 23h02",
+ "source_mise_a_jour": "6 déc. 2026 à 06h38",
  "journees": 22,
  "classement": [
   {
@@ -48,6 +48,20 @@
   },
   {
    "rang": 4,
+   "club": "HAILLAN HANDBALL",
+   "joues": 8,
+   "gagnes": 4,
+   "nuls": 0,
+   "perdus": 4,
+   "bp": 190,
+   "bc": 187,
+   "diff": 3,
+   "points": 19,
+   "nous": false,
+   "stats_partielles": true
+  },
+  {
+   "rang": 5,
    "club": "SA GAZINET CESTAS 2",
    "joues": 8,
    "gagnes": 5,
@@ -61,7 +75,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 5,
+   "rang": 6,
    "club": "HBC PAYS CASTILLONNAIS",
    "joues": 8,
    "gagnes": 5,
@@ -75,7 +89,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 6,
+   "rang": 7,
    "club": "MEDOC HANDBALL 2",
    "joues": 8,
    "gagnes": 4,
@@ -85,20 +99,6 @@
    "bc": 186,
    "diff": 33,
    "points": 17,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 7,
-   "club": "HAILLAN HANDBALL",
-   "joues": 8,
-   "gagnes": 4,
-   "nuls": 0,
-   "perdus": 4,
-   "bp": 190,
-   "bc": 187,
-   "diff": 3,
-   "points": 16,
    "nous": false,
    "stats_partielles": false
   },
@@ -118,20 +118,6 @@
   },
   {
    "rang": 9,
-   "club": "PE2M HB 2",
-   "joues": 8,
-   "gagnes": 2,
-   "nuls": 2,
-   "perdus": 4,
-   "bp": 195,
-   "bc": 202,
-   "diff": -7,
-   "points": 14,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 10,
    "club": "HANDBALL SAINT MEDARD D'EYRANS",
    "joues": 8,
    "gagnes": 3,
@@ -140,6 +126,20 @@
    "bp": 164,
    "bc": 192,
    "diff": -28,
+   "points": 15,
+   "nous": false,
+   "stats_partielles": true
+  },
+  {
+   "rang": 10,
+   "club": "PE2M HB 2",
+   "joues": 8,
+   "gagnes": 2,
+   "nuls": 2,
+   "perdus": 4,
+   "bp": 195,
+   "bc": 202,
+   "diff": -7,
    "points": 14,
    "nous": false,
    "stats_partielles": false
@@ -886,7 +886,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 6 DÉCEMBRE 2026 À 14H00 HANDBALL SAINT MEDARD D'EYRANS - - HAILLAN HANDBALL VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2636311",
@@ -900,7 +901,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 6 DÉCEMBRE 2026 À 16H00 SA GAZINET CESTAS 2 - - AS HB DU FRONSADAIS VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2636314",
@@ -2023,5 +2025,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-06 01:05"
+ "genere_le": "2026-12-06 16:42"
 }
