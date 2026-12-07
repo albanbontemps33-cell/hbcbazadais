@@ -1,7 +1,7 @@
 {
  "equipe": "-13 F 1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u13-feminine-32777/poule-193722/",
- "source_mise_a_jour": "5 déc. 2026 à 23h55",
+ "source_mise_a_jour": "6 déc. 2026 à 17h59",
  "journees": 10,
  "classement": [
   {
@@ -49,19 +49,33 @@
   {
    "rang": 4,
    "club": "HBC CREONNAIS",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 4,
    "nuls": 0,
-   "perdus": 4,
-   "bp": 230,
-   "bc": 224,
-   "diff": 6,
-   "points": 16,
+   "perdus": 5,
+   "bp": 259,
+   "bc": 267,
+   "diff": -8,
+   "points": 17,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 5,
+   "club": "SA GAZINET CESTAS",
+   "joues": 9,
+   "gagnes": 2,
+   "nuls": 0,
+   "perdus": 7,
+   "bp": 214,
+   "bc": 298,
+   "diff": -84,
+   "points": 13,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 6,
    "club": "PE2M HB 1",
    "joues": 9,
    "gagnes": 2,
@@ -71,20 +85,6 @@
    "bc": 261,
    "diff": -95,
    "points": 13,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 6,
-   "club": "SA GAZINET CESTAS",
-   "joues": 8,
-   "gagnes": 1,
-   "nuls": 0,
-   "perdus": 7,
-   "bp": 171,
-   "bc": 269,
-   "diff": -98,
-   "points": 10,
    "nous": false,
    "stats_partielles": false
   }
@@ -461,13 +461,12 @@
    "date": "Dimanche 6 décembre 2026 à 10h30",
    "domicile": "SA GAZINET CESTAS",
    "exterieur": "HBC CREONNAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "DIMANCHE 6 DÉCEMBRE 2026 À 10H30 SA GAZINET CESTAS - - HBC CREONNAIS VOIR DÉTAIL DU MATCH"
+   "score_dom": 43,
+   "score_ext": 29,
+   "affiche": "43 – 29",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2699528",
@@ -512,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-06 16:44"
+ "genere_le": "2026-12-07 01:18"
 }

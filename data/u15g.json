@@ -1,7 +1,7 @@
 {
  "equipe": "-15 G",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u15-masculin-32826/poule-194103/",
- "source_mise_a_jour": "5 déc. 2026 à 23h55",
+ "source_mise_a_jour": "6 déc. 2026 à 17h11",
  "journees": 10,
  "classement": [
   {
@@ -21,14 +21,14 @@
   {
    "rang": 2,
    "club": "SC MONSEGUR HB",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 6,
    "nuls": 0,
-   "perdus": 2,
-   "bp": 251,
-   "bc": 217,
-   "diff": 34,
-   "points": 20,
+   "perdus": 3,
+   "bp": 282,
+   "bc": 255,
+   "diff": 27,
+   "points": 21,
    "nous": false,
    "stats_partielles": false
   },
@@ -63,14 +63,14 @@
   {
    "rang": 5,
    "club": "PE2M HB",
-   "joues": 8,
-   "gagnes": 1,
+   "joues": 9,
+   "gagnes": 2,
    "nuls": 1,
    "perdus": 6,
-   "bp": 283,
-   "bc": 281,
-   "diff": 2,
-   "points": 11,
+   "bp": 321,
+   "bc": 312,
+   "diff": 9,
+   "points": 14,
    "nous": false,
    "stats_partielles": false
   },
@@ -461,13 +461,12 @@
    "date": "Dimanche 6 décembre 2026 à 11h30",
    "domicile": "PE2M HB",
    "exterieur": "SC MONSEGUR HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "DIMANCHE 6 DÉCEMBRE 2026 À 11H30 PE2M HB - - SC MONSEGUR HB VOIR DÉTAIL DU MATCH"
+   "score_dom": 38,
+   "score_ext": 31,
+   "affiche": "38 – 31",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2698127",
@@ -512,5 +511,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-12-06 16:43"
+ "genere_le": "2026-12-07 01:17"
 }
