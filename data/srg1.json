@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "8 déc. 2026 à 06h33",
+ "source_mise_a_jour": "8 déc. 2026 à 16h57",
  "journees": 22,
  "classement": [
   {
@@ -1085,6 +1085,20 @@
    "nous": false
   },
   {
+   "id": "2635529",
+   "journee": 12,
+   "iso": "2027-01-23T20:30",
+   "date": "Samedi 23 janvier 2027 à 20h30",
+   "domicile": "CM FLOIRAC CENON HANDBALL 2",
+   "exterieur": "BORDEAUX ETUDIANTS CLUB",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2635527",
    "journee": 12,
    "iso": "2027-01-23T21:30",
@@ -1105,6 +1119,20 @@
    "date": "Samedi 30 janvier 2027 à 18h30",
    "domicile": "AS AMBARESIENNE 2",
    "exterieur": "SC MONSEGUR HB 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2635539",
+   "journee": 14,
+   "iso": "2027-02-06T18:30",
+   "date": "Samedi 6 février 2027 à 18h30",
+   "domicile": "CM FLOIRAC CENON HANDBALL 2",
+   "exterieur": "HBC TEICHOIS 1",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1253,20 +1281,6 @@
    "nous": false
   },
   {
-   "id": "2635529",
-   "journee": 12,
-   "iso": "",
-   "date": "",
-   "domicile": "CM FLOIRAC CENON HANDBALL 2",
-   "exterieur": "BORDEAUX ETUDIANTS CLUB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
    "id": "2635530",
    "journee": 12,
    "iso": "",
@@ -1357,20 +1371,6 @@
    "date": "",
    "domicile": "CANEJAN HBC 2",
    "exterieur": "ST MEDARD HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2635539",
-   "journee": 14,
-   "iso": "",
-   "date": "",
-   "domicile": "CM FLOIRAC CENON HANDBALL 2",
-   "exterieur": "HBC TEICHOIS 1",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-08 08:42"
+ "genere_le": "2026-12-09 00:33"
 }
