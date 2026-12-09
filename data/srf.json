@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "8 déc. 2026 à 15h02",
+ "source_mise_a_jour": "9 déc. 2026 à 17h57",
  "journees": 22,
  "classement": [
   {
@@ -1001,6 +1001,20 @@
    "nous": false
   },
   {
+   "id": "2636322",
+   "journee": 11,
+   "iso": "2027-01-09T19:00",
+   "date": "Samedi 9 janvier 2027 à 19h00",
+   "domicile": "HANDBALL SAINT MEDARD D'EYRANS",
+   "exterieur": "AS HB DU FRONSADAIS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2636318",
    "journee": 11,
    "iso": "2027-01-09T21:00",
@@ -1091,20 +1105,6 @@
    "date": "",
    "domicile": "HANDBALL CUBZAGUAIS",
    "exterieur": "HBC PAYS CASTILLONNAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2636322",
-   "journee": 11,
-   "iso": "",
-   "date": "",
-   "domicile": "HANDBALL SAINT MEDARD D'EYRANS",
-   "exterieur": "AS HB DU FRONSADAIS",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-09 00:35"
+ "genere_le": "2026-12-09 21:58"
 }
