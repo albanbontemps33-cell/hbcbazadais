@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "9 déc. 2026 à 06h57",
+ "source_mise_a_jour": "11 déc. 2026 à 17h27",
  "journees": 22,
  "classement": [
   {
@@ -917,12 +917,12 @@
    "nous": false
   },
   {
-   "id": "2635516",
+   "id": "2635518",
    "journee": 10,
-   "iso": "2026-12-12T20:30",
-   "date": "Samedi 12 décembre 2026 à 20h30",
-   "domicile": "HAILLAN HANDBALL 1",
-   "exterieur": "SC MONSEGUR HB 1",
+   "iso": "2026-12-12T21:00",
+   "date": "Samedi 12 décembre 2026 à 21h00",
+   "domicile": "ES BLANQUEFORTAISE HBC 2",
+   "exterieur": "ST MEDARD HANDBALL 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -931,12 +931,12 @@
    "nous": false
   },
   {
-   "id": "2635518",
+   "id": "2635516",
    "journee": 10,
-   "iso": "2026-12-12T21:00",
-   "date": "Samedi 12 décembre 2026 à 21h00",
-   "domicile": "ES BLANQUEFORTAISE HBC 2",
-   "exterieur": "ST MEDARD HANDBALL 2",
+   "iso": "2026-12-12T21:30",
+   "date": "Samedi 12 décembre 2026 à 21h30",
+   "domicile": "HAILLAN HANDBALL 1",
+   "exterieur": "SC MONSEGUR HB 1",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-09 21:56"
+ "genere_le": "2026-12-12 00:27"
 }
