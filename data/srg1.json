@@ -914,7 +914,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 18H30 AS AMBARESIENNE 2 - - CM FLOIRAC CENON HANDBALL 2 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2635518",
@@ -928,7 +929,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 21H00 ES BLANQUEFORTAISE HBC 2 - - ST MEDARD HANDBALL 2 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2635516",
@@ -942,7 +944,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 21H30 HAILLAN HANDBALL 1 - - SC MONSEGUR HB 1 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2635515",
@@ -2023,5 +2026,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-12 00:27"
+ "genere_le": "2026-12-12 23:09"
 }

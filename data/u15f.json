@@ -21,14 +21,14 @@
   {
    "rang": 2,
    "club": "BORDEAUX ETUDIANTS CLUB",
-   "joues": 7,
-   "gagnes": 5,
+   "joues": 8,
+   "gagnes": 6,
    "nuls": 0,
    "perdus": 2,
-   "bp": 127,
-   "bc": 135,
-   "diff": -8,
-   "points": 17,
+   "bp": 161,
+   "bc": 161,
+   "diff": 0,
+   "points": 20,
    "nous": false,
    "stats_partielles": false
   },
@@ -63,14 +63,14 @@
   {
    "rang": 5,
    "club": "CADILLAC CERONS U15F",
-   "joues": 7,
+   "joues": 8,
    "gagnes": 1,
    "nuls": 0,
-   "perdus": 6,
-   "bp": 97,
-   "bc": 186,
-   "diff": -89,
-   "points": 8,
+   "perdus": 7,
+   "bp": 123,
+   "bc": 220,
+   "diff": -97,
+   "points": 9,
    "nous": false,
    "stats_partielles": false
   }
@@ -335,11 +335,11 @@
    "date": "Samedi 12 décembre 2026 à 16h45",
    "domicile": "CADILLAC CERONS U15F",
    "exterieur": "BORDEAUX ETUDIANTS CLUB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 26,
+   "score_ext": 34,
+   "affiche": "26 – 34",
+   "vainqueur": "ext",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -357,5 +357,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-06 01:07"
+ "genere_le": "2026-12-12 23:10"
 }

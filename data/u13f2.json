@@ -1,7 +1,7 @@
 {
  "equipe": "-13 F 2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u13-feminine-32777/poule-194061/",
- "source_mise_a_jour": "5 déc. 2026 à 23h26",
+ "source_mise_a_jour": "12 déc. 2026 à 21h02",
  "journees": 10,
  "classement": [
   {
@@ -20,29 +20,29 @@
   },
   {
    "rang": 2,
-   "club": "SC MONSEGUR HB",
-   "joues": 9,
+   "club": "HANDBALL SAINT MEDARD D'EYRANS",
+   "joues": 10,
    "gagnes": 6,
    "nuls": 1,
-   "perdus": 2,
-   "bp": 168,
-   "bc": 109,
-   "diff": 59,
-   "points": 22,
+   "perdus": 3,
+   "bp": 198,
+   "bc": 147,
+   "diff": 51,
+   "points": 23,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 3,
-   "club": "HANDBALL SAINT MEDARD D'EYRANS",
-   "joues": 9,
-   "gagnes": 5,
+   "club": "SC MONSEGUR HB",
+   "joues": 10,
+   "gagnes": 6,
    "nuls": 1,
    "perdus": 3,
-   "bp": 181,
-   "bc": 131,
-   "diff": 50,
-   "points": 20,
+   "bp": 184,
+   "bc": 126,
+   "diff": 58,
+   "points": 23,
    "nous": false,
    "stats_partielles": false
   },
@@ -56,9 +56,9 @@
    "bp": 117,
    "bc": 218,
    "diff": -101,
-   "points": 15,
+   "points": 18,
    "nous": false,
-   "stats_partielles": false
+   "stats_partielles": true
   },
   {
    "rang": 5,
@@ -70,9 +70,9 @@
    "bp": 119,
    "bc": 260,
    "diff": -141,
-   "points": 13,
+   "points": 14,
    "nous": true,
-   "stats_partielles": false
+   "stats_partielles": true
   },
   {
    "rang": 6,
@@ -475,11 +475,11 @@
    "date": "Samedi 12 décembre 2026 à 14h30",
    "domicile": "SC MONSEGUR HB",
    "exterieur": "HANDBALL SAINT MEDARD D'EYRANS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 16,
+   "score_ext": 17,
+   "affiche": "16 – 17",
+   "vainqueur": "ext",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -494,7 +494,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": true
+   "nous": true,
+   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 15H00 CADILLAC CERONS U13F - - HBC BAZADAIS 2 VOIR DÉTAIL DU MATCH"
   },
   {
    "id": "2699737",
@@ -508,8 +509,9 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 15H15 AVENIR PAILLETON - - PE2M HB 2 VOIR DÉTAIL DU MATCH"
   }
  ],
- "genere_le": "2026-12-06 01:08"
+ "genere_le": "2026-12-12 23:10"
 }

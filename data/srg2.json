@@ -494,7 +494,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 20H30 HANDBALL CLUB SAINT SYMPHORIEN - - ST MEDARD HANDBALL 2 VOIR DÉTAIL DU MATCH REMATCH DISPONIBLE"
   },
   {
    "id": "2676610",
@@ -511,5 +512,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-12-09 21:56"
+ "genere_le": "2026-12-12 23:09"
 }

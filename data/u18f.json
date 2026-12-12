@@ -1,7 +1,7 @@
 {
  "equipe": "-18 F",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u18-feminine-32775/poule-193706/",
- "source_mise_a_jour": "9 déc. 2026 à 19h27",
+ "source_mise_a_jour": "12 déc. 2026 à 20h45",
  "journees": 10,
  "classement": [
   {
@@ -21,14 +21,14 @@
   {
    "rang": 2,
    "club": "LEOGNAN - TALENCE 2",
-   "joues": 9,
-   "gagnes": 5,
+   "joues": 10,
+   "gagnes": 6,
    "nuls": 1,
    "perdus": 3,
-   "bp": 305,
-   "bc": 235,
-   "diff": 70,
-   "points": 20,
+   "bp": 347,
+   "bc": 258,
+   "diff": 89,
+   "points": 23,
    "nous": false,
    "stats_partielles": false
   },
@@ -77,14 +77,14 @@
   {
    "rang": 6,
    "club": "SC MONSEGUR HB",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 0,
    "nuls": 1,
-   "perdus": 7,
-   "bp": 176,
-   "bc": 285,
-   "diff": -109,
-   "points": 9,
+   "perdus": 8,
+   "bp": 199,
+   "bc": 327,
+   "diff": -128,
+   "points": 10,
    "nous": false,
    "stats_partielles": false
   }
@@ -466,7 +466,8 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": true
+   "nous": true,
+   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 18H30 CADILLAC - CERONS U18F - - HBC BAZADAIS VOIR DÉTAIL DU MATCH REMATCH DISPONIBLE"
   },
   {
    "id": "2699886",
@@ -475,11 +476,11 @@
    "date": "Samedi 12 décembre 2026 à 19h15",
    "domicile": "SC MONSEGUR HB",
    "exterieur": "LEOGNAN - TALENCE 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 23,
+   "score_ext": 42,
+   "affiche": "23 – 42",
+   "vainqueur": "ext",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -511,5 +512,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-09 21:59"
+ "genere_le": "2026-12-12 23:09"
 }
