@@ -1,7 +1,7 @@
 {
  "equipe": "-15 G",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u15-masculin-32826/poule-194103/",
- "source_mise_a_jour": "12 déc. 2026 à 20h54",
+ "source_mise_a_jour": "12 déc. 2026 à 22h54",
  "journees": 10,
  "classement": [
   {
@@ -63,28 +63,28 @@
   {
    "rang": 5,
    "club": "PE2M HB",
-   "joues": 9,
-   "gagnes": 2,
+   "joues": 10,
+   "gagnes": 3,
    "nuls": 1,
    "perdus": 6,
-   "bp": 321,
-   "bc": 312,
-   "diff": 9,
-   "points": 14,
+   "bp": 365,
+   "bc": 340,
+   "diff": 25,
+   "points": 17,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 6,
    "club": "AVENIR PAILLETON",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 1,
    "nuls": 0,
-   "perdus": 8,
-   "bp": 219,
-   "bc": 410,
-   "diff": -191,
-   "points": 11,
+   "perdus": 9,
+   "bp": 247,
+   "bc": 454,
+   "diff": -207,
+   "points": 12,
    "nous": false,
    "stats_partielles": false
   }
@@ -475,13 +475,12 @@
    "date": "Samedi 12 décembre 2026 à 17h00",
    "domicile": "AVENIR PAILLETON",
    "exterieur": "PE2M HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 17H00 AVENIR PAILLETON - - PE2M HB VOIR DÉTAIL DU MATCH"
+   "score_dom": 28,
+   "score_ext": 44,
+   "affiche": "28 – 44",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2698131",
@@ -512,5 +511,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-12-12 23:10"
+ "genere_le": "2026-12-13 10:41"
 }

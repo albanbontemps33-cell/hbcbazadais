@@ -1,7 +1,7 @@
 {
  "equipe": "SG2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-promotion-32460/",
- "source_mise_a_jour": "9 déc. 2026 à 19h27",
+ "source_mise_a_jour": "13 déc. 2026 à 06h38",
  "journees": 10,
  "classement": [
   {
@@ -49,28 +49,28 @@
   {
    "rang": 4,
    "club": "ST MEDARD HANDBALL 2",
-   "joues": 9,
-   "gagnes": 3,
+   "joues": 10,
+   "gagnes": 4,
    "nuls": 1,
    "perdus": 5,
-   "bp": 231,
-   "bc": 280,
-   "diff": -49,
-   "points": 16,
+   "bp": 256,
+   "bc": 303,
+   "diff": -47,
+   "points": 19,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 5,
    "club": "HANDBALL CLUB SAINT SYMPHORIEN",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 2,
    "nuls": 1,
-   "perdus": 6,
-   "bp": 237,
-   "bc": 266,
-   "diff": -29,
-   "points": 14,
+   "perdus": 7,
+   "bp": 260,
+   "bc": 291,
+   "diff": -31,
+   "points": 15,
    "nous": false,
    "stats_partielles": false
   },
@@ -489,13 +489,12 @@
    "date": "Samedi 12 décembre 2026 à 20h30",
    "domicile": "HANDBALL CLUB SAINT SYMPHORIEN",
    "exterieur": "ST MEDARD HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 20H30 HANDBALL CLUB SAINT SYMPHORIEN - - ST MEDARD HANDBALL 2 VOIR DÉTAIL DU MATCH REMATCH DISPONIBLE"
+   "score_dom": 23,
+   "score_ext": 25,
+   "affiche": "23 – 25",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2676610",
@@ -512,5 +511,5 @@
    "nous": true
   }
  ],
- "genere_le": "2026-12-12 23:09"
+ "genere_le": "2026-12-13 10:40"
 }

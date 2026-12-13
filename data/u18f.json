@@ -1,7 +1,7 @@
 {
  "equipe": "-18 F",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u18-feminine-32775/poule-193706/",
- "source_mise_a_jour": "12 déc. 2026 à 20h45",
+ "source_mise_a_jour": "13 déc. 2026 à 06h57",
  "journees": 10,
  "classement": [
   {
@@ -34,30 +34,30 @@
   },
   {
    "rang": 3,
-   "club": "CADILLAC - CERONS U18F",
-   "joues": 9,
-   "gagnes": 3,
+   "club": "HBC BAZADAIS",
+   "joues": 10,
+   "gagnes": 4,
    "nuls": 2,
    "perdus": 4,
-   "bp": 205,
-   "bc": 283,
-   "diff": -78,
-   "points": 17,
-   "nous": false,
+   "bp": 242,
+   "bc": 237,
+   "diff": 5,
+   "points": 20,
+   "nous": true,
    "stats_partielles": false
   },
   {
    "rang": 4,
-   "club": "HBC BAZADAIS",
-   "joues": 9,
+   "club": "CADILLAC - CERONS U18F",
+   "joues": 10,
    "gagnes": 3,
    "nuls": 2,
-   "perdus": 4,
-   "bp": 213,
-   "bc": 214,
-   "diff": -1,
-   "points": 17,
-   "nous": true,
+   "perdus": 5,
+   "bp": 228,
+   "bc": 312,
+   "diff": -84,
+   "points": 18,
+   "nous": false,
    "stats_partielles": false
   },
   {
@@ -461,13 +461,12 @@
    "date": "Samedi 12 décembre 2026 à 18h30",
    "domicile": "CADILLAC - CERONS U18F",
    "exterieur": "HBC BAZADAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 18H30 CADILLAC - CERONS U18F - - HBC BAZADAIS VOIR DÉTAIL DU MATCH REMATCH DISPONIBLE"
+   "score_dom": 23,
+   "score_ext": 29,
+   "affiche": "23 – 29",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": true
   },
   {
    "id": "2699886",
@@ -512,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-12 23:09"
+ "genere_le": "2026-12-13 10:41"
 }

@@ -1,7 +1,7 @@
 {
  "equipe": "-15 F",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u15-feminine-32776/poule-194055/",
- "source_mise_a_jour": "6 déc. 2026 à 00h00",
+ "source_mise_a_jour": "12 déc. 2026 à 22h00",
  "journees": 10,
  "classement": [
   {
@@ -354,8 +354,9 @@
    "affiche": null,
    "vainqueur": null,
    "statut": "à venir",
-   "nous": false
+   "nous": false,
+   "brut": "DIMANCHE 13 DÉCEMBRE 2026 À 10H00 HANDBALL SAINT MEDARD D'EYRANS 2 - - SC MONSEGUR HB VOIR DÉTAIL DU MATCH"
   }
  ],
- "genere_le": "2026-12-12 23:10"
+ "genere_le": "2026-12-13 10:41"
 }

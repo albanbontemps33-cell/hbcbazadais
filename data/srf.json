@@ -1,11 +1,25 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "12 déc. 2026 à 20h01",
+ "source_mise_a_jour": "13 déc. 2026 à 08h36",
  "journees": 22,
  "classement": [
   {
    "rang": 1,
+   "club": "LORMONT HANDBALL HAUTS DE GARONNE",
+   "joues": 9,
+   "gagnes": 8,
+   "nuls": 0,
+   "perdus": 1,
+   "bp": 310,
+   "bc": 182,
+   "diff": 128,
+   "points": 25,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 2,
    "club": "HBC BAZADAIS",
    "joues": 10,
    "gagnes": 6,
@@ -16,20 +30,6 @@
    "diff": 18,
    "points": 23,
    "nous": true,
-   "stats_partielles": false
-  },
-  {
-   "rang": 2,
-   "club": "LORMONT HANDBALL HAUTS DE GARONNE",
-   "joues": 8,
-   "gagnes": 7,
-   "nuls": 0,
-   "perdus": 1,
-   "bp": 266,
-   "bc": 156,
-   "diff": 110,
-   "points": 22,
-   "nous": false,
    "stats_partielles": false
   },
   {
@@ -62,6 +62,20 @@
   },
   {
    "rang": 5,
+   "club": "HBC PAYS CASTILLONNAIS",
+   "joues": 9,
+   "gagnes": 6,
+   "nuls": 0,
+   "perdus": 3,
+   "bp": 212,
+   "bc": 201,
+   "diff": 11,
+   "points": 21,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 6,
    "club": "HAILLAN HANDBALL",
    "joues": 9,
    "gagnes": 5,
@@ -75,21 +89,21 @@
    "stats_partielles": false
   },
   {
-   "rang": 6,
-   "club": "HBC PAYS CASTILLONNAIS",
-   "joues": 8,
-   "gagnes": 5,
-   "nuls": 0,
-   "perdus": 3,
-   "bp": 185,
-   "bc": 178,
-   "diff": 7,
-   "points": 18,
+   "rang": 7,
+   "club": "AVENIR PAILLETON 2",
+   "joues": 10,
+   "gagnes": 4,
+   "nuls": 1,
+   "perdus": 5,
+   "bp": 192,
+   "bc": 225,
+   "diff": -33,
+   "points": 19,
    "nous": false,
    "stats_partielles": false
   },
   {
-   "rang": 7,
+   "rang": 8,
    "club": "MEDOC HANDBALL 2",
    "joues": 8,
    "gagnes": 4,
@@ -103,21 +117,21 @@
    "stats_partielles": false
   },
   {
-   "rang": 8,
-   "club": "AVENIR PAILLETON 2",
-   "joues": 9,
+   "rang": 9,
+   "club": "HANDBALL SAINT MEDARD D'EYRANS",
+   "joues": 10,
    "gagnes": 3,
-   "nuls": 1,
-   "perdus": 5,
-   "bp": 170,
-   "bc": 207,
-   "diff": -37,
+   "nuls": 0,
+   "perdus": 7,
+   "bp": 214,
+   "bc": 249,
+   "diff": -35,
    "points": 16,
    "nous": false,
    "stats_partielles": false
   },
   {
-   "rang": 9,
+   "rang": 10,
    "club": "ARCACHON LA TESTE HBC",
    "joues": 10,
    "gagnes": 3,
@@ -131,44 +145,30 @@
    "stats_partielles": false
   },
   {
-   "rang": 10,
-   "club": "HANDBALL SAINT MEDARD D'EYRANS",
-   "joues": 9,
-   "gagnes": 3,
-   "nuls": 0,
-   "perdus": 6,
-   "bp": 191,
-   "bc": 222,
-   "diff": -31,
-   "points": 15,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
    "rang": 11,
    "club": "PE2M HB 2",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 2,
    "nuls": 2,
-   "perdus": 4,
-   "bp": 195,
-   "bc": 202,
-   "diff": -7,
-   "points": 14,
+   "perdus": 5,
+   "bp": 213,
+   "bc": 224,
+   "diff": -11,
+   "points": 15,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 12,
    "club": "AS HB DU FRONSADAIS",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 0,
    "nuls": 1,
-   "perdus": 8,
-   "bp": 192,
-   "bc": 278,
-   "diff": -86,
-   "points": 10,
+   "perdus": 9,
+   "bp": 218,
+   "bc": 322,
+   "diff": -104,
+   "points": 11,
    "nous": false,
    "stats_partielles": false
   }
@@ -923,13 +923,12 @@
    "date": "Samedi 12 décembre 2026 à 19h00",
    "domicile": "AVENIR PAILLETON 2",
    "exterieur": "PE2M HB 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 19H00 AVENIR PAILLETON 2 - - PE2M HB 2 VOIR DÉTAIL DU MATCH"
+   "score_dom": 22,
+   "score_ext": 18,
+   "affiche": "22 – 18",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2636317",
@@ -938,13 +937,12 @@
    "date": "Samedi 12 décembre 2026 à 19h30",
    "domicile": "AS HB DU FRONSADAIS",
    "exterieur": "LORMONT HANDBALL HAUTS DE GARONNE",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 19H30 AS HB DU FRONSADAIS - - LORMONT HANDBALL HAUTS DE GARONNE VOIR DÉTAIL DU MATCH"
+   "score_dom": 26,
+   "score_ext": 44,
+   "affiche": "26 – 44",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2636315",
@@ -953,13 +951,12 @@
    "date": "Samedi 12 décembre 2026 à 20h00",
    "domicile": "HBC PAYS CASTILLONNAIS",
    "exterieur": "HANDBALL SAINT MEDARD D'EYRANS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 20H00 HBC PAYS CASTILLONNAIS - - HANDBALL SAINT MEDARD D'EYRANS VOIR DÉTAIL DU MATCH"
+   "score_dom": 27,
+   "score_ext": 23,
+   "affiche": "27 – 23",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2636316",
@@ -2026,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-12 23:09"
+ "genere_le": "2026-12-13 10:40"
 }

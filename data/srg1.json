@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "11 déc. 2026 à 17h27",
+ "source_mise_a_jour": "13 déc. 2026 à 06h53",
  "journees": 22,
  "classement": [
   {
@@ -21,19 +21,47 @@
   {
    "rang": 2,
    "club": "AS AMBARESIENNE 2",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 7,
    "nuls": 0,
-   "perdus": 2,
-   "bp": 314,
-   "bc": 266,
-   "diff": 48,
-   "points": 23,
+   "perdus": 3,
+   "bp": 340,
+   "bc": 296,
+   "diff": 44,
+   "points": 24,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 3,
+   "club": "CM FLOIRAC CENON HANDBALL 2",
+   "joues": 9,
+   "gagnes": 7,
+   "nuls": 0,
+   "perdus": 2,
+   "bp": 270,
+   "bc": 217,
+   "diff": 53,
+   "points": 22,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 4,
+   "club": "HAILLAN HANDBALL 1",
+   "joues": 10,
+   "gagnes": 5,
+   "nuls": 0,
+   "perdus": 5,
+   "bp": 268,
+   "bc": 292,
+   "diff": -24,
+   "points": 20,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 5,
    "club": "HBC LIBOURNE 3",
    "joues": 9,
    "gagnes": 5,
@@ -47,7 +75,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 4,
+   "rang": 6,
    "club": "HBC BAZADAIS 1",
    "joues": 9,
    "gagnes": 5,
@@ -61,21 +89,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 5,
-   "club": "CM FLOIRAC CENON HANDBALL 2",
-   "joues": 8,
-   "gagnes": 6,
-   "nuls": 0,
-   "perdus": 2,
-   "bp": 240,
-   "bc": 191,
-   "diff": 49,
-   "points": 19,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 6,
+   "rang": 7,
    "club": "HBC TEICHOIS 1",
    "joues": 8,
    "gagnes": 5,
@@ -89,44 +103,30 @@
    "stats_partielles": false
   },
   {
-   "rang": 7,
-   "club": "ES BLANQUEFORTAISE HBC 2",
-   "joues": 9,
-   "gagnes": 4,
-   "nuls": 0,
-   "perdus": 5,
-   "bp": 300,
-   "bc": 272,
-   "diff": 28,
-   "points": 17,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
    "rang": 8,
-   "club": "HAILLAN HANDBALL 1",
-   "joues": 9,
+   "club": "ST MEDARD HANDBALL 2",
+   "joues": 10,
    "gagnes": 4,
    "nuls": 0,
-   "perdus": 5,
-   "bp": 234,
-   "bc": 262,
-   "diff": -28,
-   "points": 17,
+   "perdus": 6,
+   "bp": 289,
+   "bc": 326,
+   "diff": -37,
+   "points": 18,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 9,
-   "club": "ST MEDARD HANDBALL 2",
-   "joues": 9,
-   "gagnes": 3,
+   "club": "ES BLANQUEFORTAISE HBC 2",
+   "joues": 10,
+   "gagnes": 4,
    "nuls": 0,
    "perdus": 6,
-   "bp": 256,
-   "bc": 295,
-   "diff": -39,
-   "points": 15,
+   "bp": 331,
+   "bc": 305,
+   "diff": 26,
+   "points": 18,
    "nous": false,
    "stats_partielles": false
   },
@@ -161,14 +161,14 @@
   {
    "rang": 12,
    "club": "SC MONSEGUR HB 1",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 0,
    "nuls": 0,
-   "perdus": 9,
-   "bp": 242,
-   "bc": 375,
-   "diff": -133,
-   "points": 9,
+   "perdus": 10,
+   "bp": 272,
+   "bc": 409,
+   "diff": -137,
+   "points": 10,
    "nous": false,
    "stats_partielles": false
   }
@@ -909,13 +909,12 @@
    "date": "Samedi 12 décembre 2026 à 18h30",
    "domicile": "AS AMBARESIENNE 2",
    "exterieur": "CM FLOIRAC CENON HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 18H30 AS AMBARESIENNE 2 - - CM FLOIRAC CENON HANDBALL 2 VOIR DÉTAIL DU MATCH"
+   "score_dom": 26,
+   "score_ext": 30,
+   "affiche": "26 – 30",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2635518",
@@ -924,13 +923,12 @@
    "date": "Samedi 12 décembre 2026 à 21h00",
    "domicile": "ES BLANQUEFORTAISE HBC 2",
    "exterieur": "ST MEDARD HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 21H00 ES BLANQUEFORTAISE HBC 2 - - ST MEDARD HANDBALL 2 VOIR DÉTAIL DU MATCH"
+   "score_dom": 31,
+   "score_ext": 33,
+   "affiche": "31 – 33",
+   "vainqueur": "ext",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2635516",
@@ -939,13 +937,12 @@
    "date": "Samedi 12 décembre 2026 à 21h30",
    "domicile": "HAILLAN HANDBALL 1",
    "exterieur": "SC MONSEGUR HB 1",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "SAMEDI 12 DÉCEMBRE 2026 À 21H30 HAILLAN HANDBALL 1 - - SC MONSEGUR HB 1 VOIR DÉTAIL DU MATCH"
+   "score_dom": 34,
+   "score_ext": 30,
+   "affiche": "34 – 30",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2635515",
@@ -2026,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-12 23:09"
+ "genere_le": "2026-12-13 10:40"
 }
