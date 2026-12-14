@@ -1,11 +1,25 @@
 {
  "equipe": "SG2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-promotion-32460/",
- "source_mise_a_jour": "13 déc. 2026 à 06h38",
+ "source_mise_a_jour": "13 déc. 2026 à 18h22",
  "journees": 10,
  "classement": [
   {
    "rang": 1,
+   "club": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
+   "joues": 10,
+   "gagnes": 9,
+   "nuls": 0,
+   "perdus": 1,
+   "bp": 356,
+   "bc": 283,
+   "diff": 73,
+   "points": 28,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 2,
    "club": "US MIOS BIGANOS 2",
    "joues": 10,
    "gagnes": 8,
@@ -15,20 +29,6 @@
    "bc": 259,
    "diff": 72,
    "points": 26,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 2,
-   "club": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
-   "joues": 9,
-   "gagnes": 8,
-   "nuls": 0,
-   "perdus": 1,
-   "bp": 320,
-   "bc": 255,
-   "diff": 65,
-   "points": 25,
    "nous": false,
    "stats_partielles": false
   },
@@ -77,14 +77,14 @@
   {
    "rang": 6,
    "club": "HBC BAZADAIS 2",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 1,
    "nuls": 0,
-   "perdus": 8,
-   "bp": 225,
-   "bc": 281,
-   "diff": -56,
-   "points": 11,
+   "perdus": 9,
+   "bp": 253,
+   "bc": 317,
+   "diff": -64,
+   "points": 12,
    "nous": true,
    "stats_partielles": false
   }
@@ -503,13 +503,13 @@
    "date": "Dimanche 13 décembre 2026 à 16h00",
    "domicile": "HBC BAZADAIS 2",
    "exterieur": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 28,
+   "score_ext": 36,
+   "affiche": "28 – 36",
+   "vainqueur": "ext",
+   "statut": "joué",
    "nous": true
   }
  ],
- "genere_le": "2026-12-13 10:40"
+ "genere_le": "2026-12-14 04:47"
 }

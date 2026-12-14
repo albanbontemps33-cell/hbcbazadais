@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "13 déc. 2026 à 08h36",
+ "source_mise_a_jour": "13 déc. 2026 à 18h03",
  "journees": 22,
  "classement": [
   {
@@ -20,6 +20,20 @@
   },
   {
    "rang": 2,
+   "club": "HANDBALL CUBZAGUAIS",
+   "joues": 10,
+   "gagnes": 5,
+   "nuls": 3,
+   "perdus": 2,
+   "bp": 272,
+   "bc": 259,
+   "diff": 13,
+   "points": 23,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 3,
    "club": "HBC BAZADAIS",
    "joues": 10,
    "gagnes": 6,
@@ -33,35 +47,35 @@
    "stats_partielles": false
   },
   {
-   "rang": 3,
+   "rang": 4,
    "club": "SA GAZINET CESTAS 2",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 6,
    "nuls": 0,
-   "perdus": 3,
-   "bp": 237,
-   "bc": 213,
-   "diff": 24,
-   "points": 21,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 4,
-   "club": "HANDBALL CUBZAGUAIS",
-   "joues": 9,
-   "gagnes": 5,
-   "nuls": 2,
-   "perdus": 2,
-   "bp": 254,
-   "bc": 241,
-   "diff": 13,
-   "points": 21,
+   "perdus": 4,
+   "bp": 260,
+   "bc": 237,
+   "diff": 23,
+   "points": 22,
    "nous": false,
    "stats_partielles": false
   },
   {
    "rang": 5,
+   "club": "HAILLAN HANDBALL",
+   "joues": 10,
+   "gagnes": 5,
+   "nuls": 1,
+   "perdus": 4,
+   "bp": 238,
+   "bc": 232,
+   "diff": 6,
+   "points": 21,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 6,
    "club": "HBC PAYS CASTILLONNAIS",
    "joues": 9,
    "gagnes": 6,
@@ -75,21 +89,21 @@
    "stats_partielles": false
   },
   {
-   "rang": 6,
-   "club": "HAILLAN HANDBALL",
+   "rang": 7,
+   "club": "MEDOC HANDBALL 2",
    "joues": 9,
    "gagnes": 5,
-   "nuls": 0,
-   "perdus": 4,
-   "bp": 220,
-   "bc": 214,
-   "diff": 6,
-   "points": 19,
+   "nuls": 1,
+   "perdus": 3,
+   "bp": 243,
+   "bc": 209,
+   "diff": 34,
+   "points": 20,
    "nous": false,
    "stats_partielles": false
   },
   {
-   "rang": 7,
+   "rang": 8,
    "club": "AVENIR PAILLETON 2",
    "joues": 10,
    "gagnes": 4,
@@ -99,20 +113,6 @@
    "bc": 225,
    "diff": -33,
    "points": 19,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 8,
-   "club": "MEDOC HANDBALL 2",
-   "joues": 8,
-   "gagnes": 4,
-   "nuls": 1,
-   "perdus": 3,
-   "bp": 219,
-   "bc": 186,
-   "diff": 33,
-   "points": 17,
    "nous": false,
    "stats_partielles": false
   },
@@ -965,11 +965,11 @@
    "date": "Dimanche 13 décembre 2026 à 12h00",
    "domicile": "MEDOC HANDBALL 2",
    "exterieur": "SA GAZINET CESTAS 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 24,
+   "score_ext": 23,
+   "affiche": "24 – 23",
+   "vainqueur": "dom",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -979,11 +979,11 @@
    "date": "Dimanche 13 décembre 2026 à 16h00",
    "domicile": "HAILLAN HANDBALL",
    "exterieur": "HANDBALL CUBZAGUAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
+   "score_dom": 18,
+   "score_ext": 18,
+   "affiche": "18 – 18",
+   "vainqueur": "nul",
+   "statut": "joué",
    "nous": false
   },
   {
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-13 10:40"
+ "genere_le": "2026-12-14 04:47"
 }

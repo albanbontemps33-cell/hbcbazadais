@@ -1,7 +1,7 @@
 {
  "equipe": "-13 F 1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-u13-feminine-32777/poule-193722/",
- "source_mise_a_jour": "12 déc. 2026 à 14h56",
+ "source_mise_a_jour": "13 déc. 2026 à 15h56",
  "journees": 10,
  "classement": [
   {
@@ -49,14 +49,14 @@
   {
    "rang": 4,
    "club": "HBC CREONNAIS",
-   "joues": 9,
-   "gagnes": 4,
+   "joues": 10,
+   "gagnes": 5,
    "nuls": 0,
    "perdus": 5,
-   "bp": 259,
-   "bc": 267,
-   "diff": -8,
-   "points": 17,
+   "bp": 292,
+   "bc": 280,
+   "diff": 12,
+   "points": 20,
    "nous": false,
    "stats_partielles": false
   },
@@ -77,14 +77,14 @@
   {
    "rang": 6,
    "club": "PE2M HB 1",
-   "joues": 9,
+   "joues": 10,
    "gagnes": 2,
    "nuls": 0,
-   "perdus": 7,
-   "bp": 166,
-   "bc": 261,
-   "diff": -95,
-   "points": 13,
+   "perdus": 8,
+   "bp": 179,
+   "bc": 294,
+   "diff": -115,
+   "points": 14,
    "nous": false,
    "stats_partielles": false
   }
@@ -503,14 +503,13 @@
    "date": "Dimanche 13 décembre 2026 à 10h00",
    "domicile": "HBC CREONNAIS",
    "exterieur": "PE2M HB 1",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "DIMANCHE 13 DÉCEMBRE 2026 À 10H00 HBC CREONNAIS - - PE2M HB 1 VOIR DÉTAIL DU MATCH"
+   "score_dom": 33,
+   "score_ext": 13,
+   "affiche": "33 – 13",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   }
  ],
- "genere_le": "2026-12-13 10:41"
+ "genere_le": "2026-12-14 04:48"
 }
