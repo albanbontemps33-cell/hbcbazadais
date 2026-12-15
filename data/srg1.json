@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "13 déc. 2026 à 18h22",
+ "source_mise_a_jour": "14 déc. 2026 à 16h11",
  "journees": 22,
  "classement": [
   {
@@ -91,14 +91,14 @@
   {
    "rang": 7,
    "club": "HBC TEICHOIS 1",
-   "joues": 8,
+   "joues": 9,
    "gagnes": 5,
    "nuls": 0,
-   "perdus": 3,
-   "bp": 263,
-   "bc": 211,
-   "diff": 52,
-   "points": 18,
+   "perdus": 4,
+   "bp": 286,
+   "bc": 237,
+   "diff": 49,
+   "points": 19,
    "nous": false,
    "stats_partielles": false
   },
@@ -133,14 +133,14 @@
   {
    "rang": 10,
    "club": "BORDEAUX ETUDIANTS CLUB",
-   "joues": 8,
-   "gagnes": 3,
+   "joues": 9,
+   "gagnes": 4,
    "nuls": 0,
    "perdus": 5,
-   "bp": 238,
-   "bc": 254,
-   "diff": -16,
-   "points": 14,
+   "bp": 264,
+   "bc": 277,
+   "diff": -13,
+   "points": 17,
    "nous": false,
    "stats_partielles": false
   },
@@ -951,13 +951,12 @@
    "date": "Dimanche 13 décembre 2026 à 13h00",
    "domicile": "BORDEAUX ETUDIANTS CLUB",
    "exterieur": "HBC TEICHOIS 1",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false,
-   "brut": "DIMANCHE 13 DÉCEMBRE 2026 À 13H00 BORDEAUX ETUDIANTS CLUB - - HBC TEICHOIS 1 VOIR DÉTAIL DU MATCH"
+   "score_dom": 26,
+   "score_ext": 23,
+   "affiche": "26 – 23",
+   "vainqueur": "dom",
+   "statut": "joué",
+   "nous": false
   },
   {
    "id": "2635517",
@@ -2024,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-14 04:47"
+ "genere_le": "2026-12-15 02:37"
 }
