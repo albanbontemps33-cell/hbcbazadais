@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "14 déc. 2026 à 06h57",
+ "source_mise_a_jour": "15 déc. 2026 à 15h13",
  "journees": 22,
  "classement": [
   {
@@ -1015,6 +1015,20 @@
    "nous": false
   },
   {
+   "id": "2636319",
+   "journee": 11,
+   "iso": "2027-01-09T19:30",
+   "date": "Samedi 9 janvier 2027 à 19h30",
+   "domicile": "HBC BAZADAIS",
+   "exterieur": "AVENIR PAILLETON 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": true
+  },
+  {
    "id": "2636318",
    "journee": 11,
    "iso": "2027-01-09T21:00",
@@ -1083,20 +1097,6 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
-  },
-  {
-   "id": "2636319",
-   "journee": 11,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC BAZADAIS",
-   "exterieur": "AVENIR PAILLETON 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true
   },
   {
    "id": "2636320",
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-15 02:37"
+ "genere_le": "2026-12-16 03:19"
 }

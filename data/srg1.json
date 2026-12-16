@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "14 déc. 2026 à 16h11",
+ "source_mise_a_jour": "15 déc. 2026 à 15h14",
  "journees": 22,
  "classement": [
   {
@@ -1043,6 +1043,20 @@
    "nous": false
   },
   {
+   "id": "2635522",
+   "journee": 11,
+   "iso": "2027-01-09T21:30",
+   "date": "Samedi 9 janvier 2027 à 21h30",
+   "domicile": "HBC BAZADAIS 1",
+   "exterieur": "BORDEAUX ETUDIANTS CLUB",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": true
+  },
+  {
    "id": "2635473",
    "journee": 3,
    "iso": "2027-01-16T21:00",
@@ -1237,20 +1251,6 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
-  },
-  {
-   "id": "2635522",
-   "journee": 11,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC BAZADAIS 1",
-   "exterieur": "BORDEAUX ETUDIANTS CLUB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true
   },
   {
    "id": "2635523",
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-15 02:37"
+ "genere_le": "2026-12-16 03:18"
 }
