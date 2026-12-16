@@ -1,7 +1,7 @@
 {
  "equipe": "SG2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-promotion-32460/",
- "source_mise_a_jour": "14 déc. 2026 à 21h49",
+ "source_mise_a_jour": "16 déc. 2026 à 14h17",
  "journees": 10,
  "classement": [
   {
@@ -105,6 +105,34 @@
    "nous": false
   },
   {
+   "id": "2805761",
+   "journee": 2,
+   "iso": "2027-01-23T21:30",
+   "date": "Samedi 23 janvier 2027 à 21h30",
+   "domicile": "HBC COUTRAS",
+   "exterieur": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2805762",
+   "journee": 2,
+   "iso": "2027-01-24T16:00",
+   "date": "Dimanche 24 janvier 2027 à 16h00",
+   "domicile": "US MIOS BIGANOS 2",
+   "exterieur": "HAILLAN HANDBALL 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2805758",
    "journee": 1,
    "iso": "",
@@ -125,34 +153,6 @@
    "date": "",
    "domicile": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
    "exterieur": "ST LOUBES HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805761",
-   "journee": 2,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC COUTRAS",
-   "exterieur": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805762",
-   "journee": 2,
-   "iso": "",
-   "date": "",
-   "domicile": "US MIOS BIGANOS 2",
-   "exterieur": "HAILLAN HANDBALL 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -511,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-16 03:19"
+ "genere_le": "2026-12-16 18:13"
 }
