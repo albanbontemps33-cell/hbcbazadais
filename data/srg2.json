@@ -1,7 +1,7 @@
 {
  "equipe": "SG2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-promotion-32460/",
- "source_mise_a_jour": "22 déc. 2026 à 20h06",
+ "source_mise_a_jour": "23 déc. 2026 à 21h04",
  "journees": 10,
  "classement": [
   {
@@ -90,6 +90,20 @@
   }
  ],
  "calendrier": [
+  {
+   "id": "2805758",
+   "journee": 1,
+   "iso": "2027-01-09T18:30",
+   "date": "Samedi 9 janvier 2027 à 18h30",
+   "domicile": "HAILLAN HANDBALL 2",
+   "exterieur": "HBC COUTRAS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
   {
    "id": "2805759",
    "journee": 1,
@@ -194,20 +208,6 @@
    "iso": "2027-03-07T14:00",
    "date": "Dimanche 7 mars 2027 à 14h00",
    "domicile": "ST LOUBES HB",
-   "exterieur": "HBC COUTRAS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805758",
-   "journee": 1,
-   "iso": "",
-   "date": "",
-   "domicile": "HAILLAN HANDBALL 2",
    "exterieur": "HBC COUTRAS",
    "score_dom": null,
    "score_ext": null,
@@ -511,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-23 14:46"
+ "genere_le": "2026-12-23 23:55"
 }
