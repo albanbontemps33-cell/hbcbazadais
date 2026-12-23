@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "16 déc. 2026 à 17h51",
+ "source_mise_a_jour": "23 déc. 2026 à 13h35",
  "journees": 22,
  "classement": [
   {
@@ -1085,6 +1085,48 @@
    "nous": false
   },
   {
+   "id": "2636328",
+   "journee": 12,
+   "iso": "2027-01-23T20:30",
+   "date": "Samedi 23 janvier 2027 à 20h30",
+   "domicile": "LORMONT HANDBALL HAUTS DE GARONNE",
+   "exterieur": "ARCACHON LA TESTE HBC",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2636324",
+   "journee": 12,
+   "iso": "2027-01-23T21:00",
+   "date": "Samedi 23 janvier 2027 à 21h00",
+   "domicile": "PE2M HB 2",
+   "exterieur": "HBC BAZADAIS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": true
+  },
+  {
+   "id": "2636329",
+   "journee": 12,
+   "iso": "2027-01-23T21:30",
+   "date": "Samedi 23 janvier 2027 à 21h30",
+   "domicile": "HANDBALL SAINT MEDARD D'EYRANS",
+   "exterieur": "MEDOC HANDBALL 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2636333",
    "journee": 13,
    "iso": "2027-01-30T19:00",
@@ -1111,6 +1153,62 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
+  },
+  {
+   "id": "2636330",
+   "journee": 13,
+   "iso": "2027-01-30T21:00",
+   "date": "Samedi 30 janvier 2027 à 21h00",
+   "domicile": "PE2M HB 2",
+   "exterieur": "HBC PAYS CASTILLONNAIS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2636331",
+   "journee": 13,
+   "iso": "2027-01-30T21:30",
+   "date": "Samedi 30 janvier 2027 à 21h30",
+   "domicile": "HBC BAZADAIS",
+   "exterieur": "SA GAZINET CESTAS 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": true
+  },
+  {
+   "id": "2636340",
+   "journee": 14,
+   "iso": "2027-02-06T19:30",
+   "date": "Samedi 6 février 2027 à 19h30",
+   "domicile": "HANDBALL SAINT MEDARD D'EYRANS",
+   "exterieur": "AVENIR PAILLETON 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2636338",
+   "journee": 14,
+   "iso": "2027-02-07T14:00",
+   "date": "Dimanche 7 février 2027 à 14h00",
+   "domicile": "LORMONT HANDBALL HAUTS DE GARONNE",
+   "exterieur": "HBC BAZADAIS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": true
   },
   {
    "id": "2636282",
@@ -1141,20 +1239,6 @@
    "nous": false
   },
   {
-   "id": "2636324",
-   "journee": 12,
-   "iso": "",
-   "date": "",
-   "domicile": "PE2M HB 2",
-   "exterieur": "HBC BAZADAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true
-  },
-  {
    "id": "2636325",
    "journee": 12,
    "iso": "",
@@ -1181,62 +1265,6 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
-  },
-  {
-   "id": "2636328",
-   "journee": 12,
-   "iso": "",
-   "date": "",
-   "domicile": "LORMONT HANDBALL HAUTS DE GARONNE",
-   "exterieur": "ARCACHON LA TESTE HBC",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2636329",
-   "journee": 12,
-   "iso": "",
-   "date": "",
-   "domicile": "HANDBALL SAINT MEDARD D'EYRANS",
-   "exterieur": "MEDOC HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2636330",
-   "journee": 13,
-   "iso": "",
-   "date": "",
-   "domicile": "PE2M HB 2",
-   "exterieur": "HBC PAYS CASTILLONNAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2636331",
-   "journee": 13,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC BAZADAIS",
-   "exterieur": "SA GAZINET CESTAS 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true
   },
   {
    "id": "2636332",
@@ -1295,40 +1323,12 @@
    "nous": false
   },
   {
-   "id": "2636338",
-   "journee": 14,
-   "iso": "",
-   "date": "",
-   "domicile": "LORMONT HANDBALL HAUTS DE GARONNE",
-   "exterieur": "HBC BAZADAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true
-  },
-  {
    "id": "2636339",
    "journee": 14,
    "iso": "",
    "date": "",
    "domicile": "HAILLAN HANDBALL",
    "exterieur": "MEDOC HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2636340",
-   "journee": 14,
-   "iso": "",
-   "date": "",
-   "domicile": "HANDBALL SAINT MEDARD D'EYRANS",
-   "exterieur": "AVENIR PAILLETON 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-17 01:04"
+ "genere_le": "2026-12-23 14:46"
 }

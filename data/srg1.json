@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "16 déc. 2026 à 06h32",
+ "source_mise_a_jour": "22 déc. 2026 à 17h30",
  "journees": 22,
  "classement": [
   {
@@ -1059,8 +1059,8 @@
   {
    "id": "2635473",
    "journee": 3,
-   "iso": "2027-01-16T21:00",
-   "date": "Samedi 16 janvier 2027 à 21h00",
+   "iso": "2027-01-16T20:15",
+   "date": "Samedi 16 janvier 2027 à 20h15",
    "domicile": "HBC TEICHOIS 1",
    "exterieur": "CM FLOIRAC CENON HANDBALL 2",
    "score_dom": null,
@@ -1127,12 +1127,54 @@
    "nous": true
   },
   {
+   "id": "2635530",
+   "journee": 12,
+   "iso": "2027-01-23T21:30",
+   "date": "Samedi 23 janvier 2027 à 21h30",
+   "domicile": "SC MONSEGUR HB 1",
+   "exterieur": "GRADIGNAN HANDBALL CLUB 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2635537",
    "journee": 13,
    "iso": "2027-01-30T18:30",
    "date": "Samedi 30 janvier 2027 à 18h30",
    "domicile": "AS AMBARESIENNE 2",
    "exterieur": "SC MONSEGUR HB 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2635534",
+   "journee": 13,
+   "iso": "2027-01-30T19:30",
+   "date": "Samedi 30 janvier 2027 à 19h30",
+   "domicile": "HBC BAZADAIS 1",
+   "exterieur": "CM FLOIRAC CENON HANDBALL 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": true
+  },
+  {
+   "id": "2635538",
+   "journee": 13,
+   "iso": "2027-01-31T16:00",
+   "date": "Dimanche 31 janvier 2027 à 16h00",
+   "domicile": "CANEJAN HBC 2",
+   "exterieur": "ST MEDARD HANDBALL 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1153,6 +1195,20 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
+  },
+  {
+   "id": "2635541",
+   "journee": 14,
+   "iso": "2027-02-07T14:00",
+   "date": "Dimanche 7 février 2027 à 14h00",
+   "domicile": "HBC LIBOURNE 3",
+   "exterieur": "HBC BAZADAIS 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": true
   },
   {
    "id": "2635547",
@@ -1281,20 +1337,6 @@
    "nous": false
   },
   {
-   "id": "2635530",
-   "journee": 12,
-   "iso": "",
-   "date": "",
-   "domicile": "SC MONSEGUR HB 1",
-   "exterieur": "GRADIGNAN HANDBALL CLUB 1",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
    "id": "2635532",
    "journee": 12,
    "iso": "",
@@ -1321,20 +1363,6 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
-  },
-  {
-   "id": "2635534",
-   "journee": 13,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC BAZADAIS 1",
-   "exterieur": "CM FLOIRAC CENON HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true
   },
   {
    "id": "2635535",
@@ -1365,20 +1393,6 @@
    "nous": false
   },
   {
-   "id": "2635538",
-   "journee": 13,
-   "iso": "",
-   "date": "",
-   "domicile": "CANEJAN HBC 2",
-   "exterieur": "ST MEDARD HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
    "id": "2635540",
    "journee": 14,
    "iso": "",
@@ -1391,20 +1405,6 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
-  },
-  {
-   "id": "2635541",
-   "journee": 14,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC LIBOURNE 3",
-   "exterieur": "HBC BAZADAIS 1",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": true
   },
   {
    "id": "2635542",
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-16 18:13"
+ "genere_le": "2026-12-23 14:46"
 }

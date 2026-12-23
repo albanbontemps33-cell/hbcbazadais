@@ -1,25 +1,11 @@
 {
  "equipe": "SG2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-promotion-32460/",
- "source_mise_a_jour": "17 déc. 2026 à 10h29",
+ "source_mise_a_jour": "22 déc. 2026 à 20h06",
  "journees": 10,
  "classement": [
   {
    "rang": 1,
-   "club": "ST LOUBES HB",
-   "joues": 0,
-   "gagnes": 0,
-   "nuls": 0,
-   "perdus": 0,
-   "bp": 0,
-   "bc": 0,
-   "diff": 0,
-   "points": 0,
-   "nous": false,
-   "stats_partielles": false
-  },
-  {
-   "rang": 2,
    "club": "US MIOS BIGANOS 2",
    "joues": 0,
    "gagnes": 0,
@@ -33,7 +19,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 3,
+   "rang": 2,
    "club": "HBC TEICHOIS 2",
    "joues": 0,
    "gagnes": 0,
@@ -47,7 +33,7 @@
    "stats_partielles": false
   },
   {
-   "rang": 4,
+   "rang": 3,
    "club": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
    "joues": 0,
    "gagnes": 0,
@@ -61,8 +47,22 @@
    "stats_partielles": false
   },
   {
-   "rang": 5,
+   "rang": 4,
    "club": "HAILLAN HANDBALL 2",
+   "joues": 0,
+   "gagnes": 0,
+   "nuls": 0,
+   "perdus": 0,
+   "bp": 0,
+   "bc": 0,
+   "diff": 0,
+   "points": 0,
+   "nous": false,
+   "stats_partielles": false
+  },
+  {
+   "rang": 5,
+   "club": "ST LOUBES HB",
    "joues": 0,
    "gagnes": 0,
    "nuls": 0,
@@ -133,12 +133,68 @@
    "nous": false
   },
   {
+   "id": "2805763",
+   "journee": 2,
+   "iso": "2027-01-24T16:00",
+   "date": "Dimanche 24 janvier 2027 à 16h00",
+   "domicile": "ST LOUBES HB",
+   "exterieur": "HBC TEICHOIS 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2805764",
+   "journee": 3,
+   "iso": "2027-01-30T21:00",
+   "date": "Samedi 30 janvier 2027 à 21h00",
+   "domicile": "ST LOUBES HB",
+   "exterieur": "US MIOS BIGANOS 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2805765",
+   "journee": 3,
+   "iso": "2027-01-30T21:30",
+   "date": "Samedi 30 janvier 2027 à 21h30",
+   "domicile": "HBC TEICHOIS 2",
+   "exterieur": "HBC COUTRAS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2805769",
    "journee": 4,
    "iso": "2027-02-06T19:30",
    "date": "Samedi 6 février 2027 à 19h30",
    "domicile": "HBC COUTRAS",
    "exterieur": "US MIOS BIGANOS 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2805772",
+   "journee": 5,
+   "iso": "2027-03-07T14:00",
+   "date": "Dimanche 7 mars 2027 à 14h00",
+   "domicile": "ST LOUBES HB",
+   "exterieur": "HBC COUTRAS",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -167,48 +223,6 @@
    "date": "",
    "domicile": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
    "exterieur": "ST LOUBES HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805763",
-   "journee": 2,
-   "iso": "",
-   "date": "",
-   "domicile": "ST LOUBES HB",
-   "exterieur": "HBC TEICHOIS 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805764",
-   "journee": 3,
-   "iso": "",
-   "date": "",
-   "domicile": "ST LOUBES HB",
-   "exterieur": "US MIOS BIGANOS 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805765",
-   "journee": 3,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC TEICHOIS 2",
-   "exterieur": "HBC COUTRAS",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -279,20 +293,6 @@
    "date": "",
    "domicile": "US MIOS BIGANOS 2",
    "exterieur": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805772",
-   "journee": 5,
-   "iso": "",
-   "date": "",
-   "domicile": "ST LOUBES HB",
-   "exterieur": "HBC COUTRAS",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -511,5 +511,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-17 14:00"
+ "genere_le": "2026-12-23 14:46"
 }
