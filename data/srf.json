@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "23 déc. 2026 à 18h49",
+ "source_mise_a_jour": "24 déc. 2026 à 07h21",
  "journees": 22,
  "classement": [
   {
@@ -1197,6 +1197,20 @@
    "nous": true
   },
   {
+   "id": "2636334",
+   "journee": 13,
+   "iso": "2027-01-31T09:30",
+   "date": "Dimanche 31 janvier 2027 à 09h30",
+   "domicile": "MEDOC HANDBALL 2",
+   "exterieur": "HANDBALL CUBZAGUAIS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2636340",
    "journee": 14,
    "iso": "2027-02-06T19:30",
@@ -1273,20 +1287,6 @@
    "date": "",
    "domicile": "AS HB DU FRONSADAIS",
    "exterieur": "HAILLAN HANDBALL",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2636334",
-   "journee": 13,
-   "iso": "",
-   "date": "",
-   "domicile": "MEDOC HANDBALL 2",
-   "exterieur": "HANDBALL CUBZAGUAIS",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-23 23:56"
+ "genere_le": "2026-12-24 14:51"
 }

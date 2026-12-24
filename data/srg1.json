@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "23 déc. 2026 à 18h44",
+ "source_mise_a_jour": "24 déc. 2026 à 11h29",
  "journees": 22,
  "classement": [
   {
@@ -1155,6 +1155,20 @@
    "nous": false
   },
   {
+   "id": "2635533",
+   "journee": 13,
+   "iso": "2027-01-30T18:30",
+   "date": "Samedi 30 janvier 2027 à 18h30",
+   "domicile": "ES BLANQUEFORTAISE HBC 2",
+   "exterieur": "HBC TEICHOIS 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2635537",
    "journee": 13,
    "iso": "2027-01-30T18:30",
@@ -1211,6 +1225,20 @@
    "nous": false
   },
   {
+   "id": "2635540",
+   "journee": 14,
+   "iso": "2027-02-06T19:00",
+   "date": "Samedi 6 février 2027 à 19h00",
+   "domicile": "ES BLANQUEFORTAISE HBC 2",
+   "exterieur": "GRADIGNAN HANDBALL CLUB 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2635541",
    "journee": 14,
    "iso": "2027-02-07T14:00",
@@ -1245,6 +1273,20 @@
    "date": "Samedi 6 mars 2027 à 21h30",
    "domicile": "HBC TEICHOIS 1",
    "exterieur": "GRADIGNAN HANDBALL CLUB 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2635554",
+   "journee": 16,
+   "iso": "2027-03-13T21:00",
+   "date": "Samedi 13 mars 2027 à 21h00",
+   "domicile": "ES BLANQUEFORTAISE HBC 2",
+   "exterieur": "CANEJAN HBC 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1351,20 +1393,6 @@
    "nous": false
   },
   {
-   "id": "2635533",
-   "journee": 13,
-   "iso": "",
-   "date": "",
-   "domicile": "ES BLANQUEFORTAISE HBC 2",
-   "exterieur": "HBC TEICHOIS 1",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
    "id": "2635535",
    "journee": 13,
    "iso": "",
@@ -1385,20 +1413,6 @@
    "date": "",
    "domicile": "BORDEAUX ETUDIANTS CLUB",
    "exterieur": "HBC LIBOURNE 3",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2635540",
-   "journee": 14,
-   "iso": "",
-   "date": "",
-   "domicile": "ES BLANQUEFORTAISE HBC 2",
-   "exterieur": "GRADIGNAN HANDBALL CLUB 1",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1539,20 +1553,6 @@
    "date": "",
    "domicile": "ST MEDARD HANDBALL 2",
    "exterieur": "CM FLOIRAC CENON HANDBALL 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2635554",
-   "journee": 16,
-   "iso": "",
-   "date": "",
-   "domicile": "ES BLANQUEFORTAISE HBC 2",
-   "exterieur": "CANEJAN HBC 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-23 23:55"
+ "genere_le": "2026-12-24 14:51"
 }
