@@ -1,7 +1,7 @@
 {
  "equipe": "SG2",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-promotion-32460/",
- "source_mise_a_jour": "24 déc. 2026 à 17h42",
+ "source_mise_a_jour": "27 déc. 2026 à 11h56",
  "journees": 10,
  "classement": [
   {
@@ -217,6 +217,48 @@
    "nous": false
   },
   {
+   "id": "2805773",
+   "journee": 6,
+   "iso": "2027-03-13T21:30",
+   "date": "Samedi 13 mars 2027 à 21h30",
+   "domicile": "HBC COUTRAS",
+   "exterieur": "HAILLAN HANDBALL 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2805780",
+   "journee": 8,
+   "iso": "2027-04-03T19:30",
+   "date": "Samedi 3 avril 2027 à 19h30",
+   "domicile": "HBC COUTRAS",
+   "exterieur": "HBC TEICHOIS 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2805787",
+   "journee": 10,
+   "iso": "2027-05-15T19:30",
+   "date": "Samedi 15 mai 2027 à 19h30",
+   "domicile": "HBC COUTRAS",
+   "exterieur": "ST LOUBES HB",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2805760",
    "journee": 1,
    "iso": "",
@@ -293,20 +335,6 @@
    "date": "",
    "domicile": "US MIOS BIGANOS 2",
    "exterieur": "ASSOCIATION SPORTIVE DE HANDBALL BRANNAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2805773",
-   "journee": 6,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC COUTRAS",
-   "exterieur": "HAILLAN HANDBALL 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -399,20 +427,6 @@
    "nous": false
   },
   {
-   "id": "2805780",
-   "journee": 8,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC COUTRAS",
-   "exterieur": "HBC TEICHOIS 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
    "id": "2805781",
    "journee": 8,
    "iso": "",
@@ -495,21 +509,7 @@
    "vainqueur": null,
    "statut": "à venir",
    "nous": false
-  },
-  {
-   "id": "2805787",
-   "journee": 10,
-   "iso": "",
-   "date": "",
-   "domicile": "HBC COUTRAS",
-   "exterieur": "ST LOUBES HB",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
   }
  ],
- "genere_le": "2026-12-24 23:52"
+ "genere_le": "2026-12-27 14:14"
 }
