@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "29 déc. 2026 à 14h51",
+ "source_mise_a_jour": "29 déc. 2026 à 19h02",
  "journees": 22,
  "classement": [
   {
@@ -1015,12 +1015,12 @@
    "nous": false
   },
   {
-   "id": "2635525",
+   "id": "2635524",
    "journee": 11,
-   "iso": "2027-01-09T20:15",
-   "date": "Samedi 9 janvier 2027 à 20h15",
-   "domicile": "ST MEDARD HANDBALL",
-   "exterieur": "GRADIGNAN HANDBALL CLUB 1",
+   "iso": "2027-01-09T20:30",
+   "date": "Samedi 9 janvier 2027 à 20h30",
+   "domicile": "CM FLOIRAC CENON HANDBALL 2",
+   "exterieur": "CANEJAN HBC 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1029,12 +1029,12 @@
    "nous": false
   },
   {
-   "id": "2635524",
+   "id": "2635525",
    "journee": 11,
    "iso": "2027-01-09T20:30",
    "date": "Samedi 9 janvier 2027 à 20h30",
-   "domicile": "CM FLOIRAC CENON HANDBALL 2",
-   "exterieur": "CANEJAN HBC 2",
+   "domicile": "ST MEDARD HANDBALL",
+   "exterieur": "GRADIGNAN HANDBALL CLUB 1",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1119,6 +1119,20 @@
    "date": "Samedi 23 janvier 2027 à 20h30",
    "domicile": "CM FLOIRAC CENON HANDBALL 2",
    "exterieur": "BORDEAUX ETUDIANTS CLUB",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
+   "id": "2635532",
+   "journee": 12,
+   "iso": "2027-01-23T20:30",
+   "date": "Samedi 23 janvier 2027 à 20h30",
+   "domicile": "ST MEDARD HANDBALL",
+   "exterieur": "AS AMBARESIENNE 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1427,20 +1441,6 @@
    "date": "",
    "domicile": "HAILLAN HANDBALL 1",
    "exterieur": "ES BLANQUEFORTAISE HBC 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2635532",
-   "journee": 12,
-   "iso": "",
-   "date": "",
-   "domicile": "ST MEDARD HANDBALL",
-   "exterieur": "AS AMBARESIENNE 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-29 16:00"
+ "genere_le": "2026-12-30 00:35"
 }
