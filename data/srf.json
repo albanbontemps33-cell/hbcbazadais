@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "30 déc. 2026 à 13h46",
+ "source_mise_a_jour": "30 déc. 2026 à 18h07",
  "journees": 22,
  "classement": [
   {
@@ -1099,6 +1099,20 @@
    "nous": false
   },
   {
+   "id": "2636327",
+   "journee": 12,
+   "iso": "2027-01-23T19:30",
+   "date": "Samedi 23 janvier 2027 à 19h30",
+   "domicile": "HANDBALL CUBZAGUAIS",
+   "exterieur": "AS HB DU FRONSADAIS",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2636328",
    "journee": 12,
    "iso": "2027-01-23T20:30",
@@ -1171,8 +1185,8 @@
   {
    "id": "2636330",
    "journee": 13,
-   "iso": "2027-01-30T21:00",
-   "date": "Samedi 30 janvier 2027 à 21h00",
+   "iso": "2027-01-30T21:30",
+   "date": "Samedi 30 janvier 2027 à 21h30",
    "domicile": "PE2M HB 2",
    "exterieur": "HBC PAYS CASTILLONNAIS",
    "score_dom": null,
@@ -1295,12 +1309,12 @@
    "nous": false
   },
   {
-   "id": "2636325",
-   "journee": 12,
-   "iso": "",
-   "date": "",
-   "domicile": "HAILLAN HANDBALL",
-   "exterieur": "HBC PAYS CASTILLONNAIS",
+   "id": "2636372",
+   "journee": 20,
+   "iso": "2027-05-01T21:30",
+   "date": "Samedi 1er mai 2027 à 21h30",
+   "domicile": "HANDBALL CUBZAGUAIS",
+   "exterieur": "PE2M HB 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1309,12 +1323,12 @@
    "nous": false
   },
   {
-   "id": "2636327",
+   "id": "2636325",
    "journee": 12,
    "iso": "",
    "date": "",
-   "domicile": "HANDBALL CUBZAGUAIS",
-   "exterieur": "AS HB DU FRONSADAIS",
+   "domicile": "HAILLAN HANDBALL",
+   "exterieur": "HBC PAYS CASTILLONNAIS",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -1771,20 +1785,6 @@
    "nous": false
   },
   {
-   "id": "2636372",
-   "journee": 20,
-   "iso": "",
-   "date": "",
-   "domicile": "HANDBALL CUBZAGUAIS",
-   "exterieur": "PE2M HB 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
    "id": "2636373",
    "journee": 20,
    "iso": "",
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-30 15:19"
+ "genere_le": "2026-12-31 00:52"
 }
