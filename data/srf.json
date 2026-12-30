@@ -1,7 +1,7 @@
 {
  "equipe": "SF",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-feminines-honneur-32465/",
- "source_mise_a_jour": "29 déc. 2026 à 20h45",
+ "source_mise_a_jour": "30 déc. 2026 à 13h46",
  "journees": 22,
  "classement": [
   {
@@ -1281,6 +1281,20 @@
    "nous": true
   },
   {
+   "id": "2636357",
+   "journee": 17,
+   "iso": "2027-03-20T19:00",
+   "date": "Samedi 20 mars 2027 à 19h00",
+   "domicile": "HANDBALL CUBZAGUAIS",
+   "exterieur": "SA GAZINET CESTAS 2",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2636325",
    "journee": 12,
    "iso": "",
@@ -1553,20 +1567,6 @@
    "date": "",
    "domicile": "ARCACHON LA TESTE HBC",
    "exterieur": "AS HB DU FRONSADAIS",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2636357",
-   "journee": 17,
-   "iso": "",
-   "date": "",
-   "domicile": "HANDBALL CUBZAGUAIS",
-   "exterieur": "SA GAZINET CESTAS 2",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-30 00:36"
+ "genere_le": "2026-12-30 15:19"
 }
