@@ -1,7 +1,7 @@
 {
  "equipe": "SG1",
  "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/gironde-16-masculins-pre-regionale-32457/poule-190872/",
- "source_mise_a_jour": "30 déc. 2026 à 13h12",
+ "source_mise_a_jour": "31 déc. 2026 à 16h37",
  "journees": 22,
  "classement": [
   {
@@ -1211,6 +1211,20 @@
    "nous": true
   },
   {
+   "id": "2635535",
+   "journee": 13,
+   "iso": "2027-01-30T21:30",
+   "date": "Samedi 30 janvier 2027 à 21h30",
+   "domicile": "GRADIGNAN HANDBALL CLUB 1",
+   "exterieur": "HAILLAN HANDBALL 1",
+   "score_dom": null,
+   "score_ext": null,
+   "affiche": null,
+   "vainqueur": null,
+   "statut": "à venir",
+   "nous": false
+  },
+  {
    "id": "2635538",
    "journee": 13,
    "iso": "2027-01-31T16:00",
@@ -1441,20 +1455,6 @@
    "date": "",
    "domicile": "HAILLAN HANDBALL 1",
    "exterieur": "ES BLANQUEFORTAISE HBC 2",
-   "score_dom": null,
-   "score_ext": null,
-   "affiche": null,
-   "vainqueur": null,
-   "statut": "à venir",
-   "nous": false
-  },
-  {
-   "id": "2635535",
-   "journee": 13,
-   "iso": "",
-   "date": "",
-   "domicile": "GRADIGNAN HANDBALL CLUB 1",
-   "exterieur": "HAILLAN HANDBALL 1",
    "score_dom": null,
    "score_ext": null,
    "affiche": null,
@@ -2023,5 +2023,5 @@
    "nous": false
   }
  ],
- "genere_le": "2026-12-30 15:18"
+ "genere_le": "2027-01-01 00:36"
 }
